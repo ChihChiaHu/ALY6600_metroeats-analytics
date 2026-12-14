@@ -1,0 +1,43 @@
+restaurant_key,restaurant_id,restaurant_name,brand_name,cuisine,zip,city,state,commission_rate,is_active,effective_date,expiration_date,is_current
+34ab5d1b08d49caf092adeb7c71ee8a0,20,"Leafy Co #3",Leafy Co,Salads,33101,Miami,FL,0.12,true,1900-01-01,9999-12-31,Y
+c7ac7202219704a6a081ec2a56bdff6e,29,"Noodle Bar #3",Noodle Bar,Ramen,02108,Boston,MA,0.12,true,1900-01-01,9999-12-31,Y
+8ad811ba1c57ee58c27357f6301412e2,3,Patty Palace,Patty Palace,Burgers,33101,Miami,FL,0.18,false,1900-01-01,9999-12-31,Y
+bde977b11181a3ba7de07cfb11db5c28,39,"Noodle Bar #4",Noodle Bar,Ramen,85001,Phoenix,AZ,0.20,true,1900-01-01,9999-12-31,Y
+63aa6821c3b793996b1bc0f84e41cb1b,10,Leafy Co,Leafy Co,Salads,98101,Seattle,WA,0.18,false,1900-01-01,9999-12-31,Y
+19491f32fb17eb30eb6135bfc31f044a,40,"Leafy Co #5",Leafy Co,Salads,85001,Phoenix,AZ,0.12,true,1900-01-01,9999-12-31,Y
+840ae7d750f8c9241c7e890b94b99b22,9,Noodle Bar,Noodle Bar,Ramen,80202,Denver,CO,0.15,false,1900-01-01,9999-12-31,Y
+b39b05714be126e19b2bbf49700fcd97,19,"Noodle Bar #2",Noodle Bar,Ramen,80202,Denver,CO,0.18,true,1900-01-01,9999-12-31,Y
+d3edbd2f740479aff6ff80463ff40ee6,8,Smoke Stack,Smoke Stack,BBQ,33101,Miami,FL,0.15,true,1900-01-01,9999-12-31,Y
+ed5681090aa6027d75db310b5b8b1924,15,"El Toro #2",El Toro,Mexican,78704,Austin,TX,0.15,true,1900-01-01,9999-12-31,Y
+cfb4f6470c29f9cd7a4eed3a3c17f900,17,"Green Fork #2",Green Fork,Vegan,98101,Seattle,WA,0.12,true,1900-01-01,9999-12-31,Y
+86408ef07b2511cfa4f85eaa7d20cf5b,13,"Patty Palace #2",Patty Palace,Burgers,78704,Austin,TX,0.15,true,1900-01-01,9999-12-31,Y
+1c210acde45d0c229170308629bf6aad,5,El Toro,El Toro,Mexican,60601,Chicago,IL,0.18,true,1900-01-01,9999-12-31,Y
+152287af7bebfee408d53df4d408ee81,18,"Smoke Stack #2",Smoke Stack,BBQ,78704,Austin,TX,0.20,true,1900-01-01,9999-12-31,Y
+4fef7aff13f81299f076594321a96096,16,"Spice Route #2",Spice Route,Indian,85001,Phoenix,AZ,0.20,true,1900-01-01,9999-12-31,Y
+e208133f0bdbfda46f7a8076ccae46f6,14,"Bangkok Bites #2",Bangkok Bites,Thai,85001,Phoenix,AZ,0.18,true,1900-01-01,9999-12-31,Y
+3282489d495400e8ff0ae493c4433af2,24,"Bangkok Bites #3",Bangkok Bites,Thai,78704,Austin,TX,0.15,true,1900-01-01,9999-12-31,Y
+1c9baeb904e9cdde4e06bce0c8c1974e,7,Green Fork,Green Fork,Vegan,97201,Portland,OR,0.15,false,1900-01-01,9999-12-31,Y
+3c63e2372c026d14949bd4853f5cde64,37,"Green Fork #4",Green Fork,Vegan,78701,Austin,TX,0.12,true,1900-01-01,9999-12-31,Y
+0804549efc0d07a002532eebc72f3a8a,22,"Sakura House #3",Sakura House,Sushi,80202,Denver,CO,0.12,false,1900-01-01,9999-12-31,Y
+a8a45f512cce29b9cd42c959943179a7,4,Bangkok Bites,Bangkok Bites,Thai,85001,Phoenix,AZ,0.15,true,1900-01-01,9999-12-31,Y
+14c0e5f8cddbd6fdcda779fa08f84b49,2,Sakura House,Sakura House,Sushi,78704,Austin,TX,0.15,true,1900-01-01,9999-12-31,Y
+a666d6bb536d6d90015ab4706cad5644,42,Sakura House (98101),Sakura House,Sushi,98101,Seattle,WA,0.15,true,1900-01-01,9999-12-31,Y
+760da2dda1be2f6aecebcb85a6ac96ae,35,"El Toro #4",El Toro,Mexican,02108,Boston,MA,0.12,false,1900-01-01,9999-12-31,Y
+b88adaf576b98ee9d5ece75d9b1b5d74,30,"Leafy Co #4",Leafy Co,Salads,94103,San Francisco,CA,0.12,true,1900-01-01,9999-12-31,Y
+16b96c4e76beae6eb11690fd2dee3a05,26,"Spice Route #3",Spice Route,Indian,78701,Austin,TX,0.18,true,1900-01-01,9999-12-31,Y
+5c5c35ec31daf4048ff872fb7cc560d0,21,"Nonna's Kitchen #3",Nonna's Kitchen,Pizza,02108,Boston,MA,0.12,true,1900-01-01,9999-12-31,Y
+615b45ff2c7573b4b5c569e5a186be96,36,"Spice Route #4",Spice Route,Indian,60601,Chicago,IL,0.12,true,1900-01-01,9999-12-31,Y
+5c46219370a4a98cadbb813dc6c4bb4b,25,"El Toro #3",El Toro,Mexican,80202,Denver,CO,0.20,true,1900-01-01,9999-12-31,Y
+91eb6e28cbe89d7224e8cccadacbb29c,28,"Smoke Stack #3",Smoke Stack,BBQ,98101,Seattle,WA,0.20,true,1900-01-01,9999-12-31,Y
+fe897a2c87def5345ddcf08fc1005971,34,"Bangkok Bites #4",Bangkok Bites,Thai,94103,San Francisco,CA,0.20,true,1900-01-01,9999-12-31,Y
+83761b3a557b847bc86cc3b06bcb4b5f,31,"Nonna's Kitchen #4",Nonna's Kitchen,Pizza,85001,Phoenix,AZ,0.18,false,1900-01-01,9999-12-31,Y
+69dd9ee88bc4515c162dfd91b2dca992,23,"Patty Palace #3",Patty Palace,Burgers,85001,Phoenix,AZ,0.12,false,1900-01-01,9999-12-31,Y
+7a16a9a4c87fd45319d7a456eb9fe6fd,27,"Green Fork #3",Green Fork,Vegan,60601,Chicago,IL,0.15,true,1900-01-01,9999-12-31,Y
+d4dfe0d38ada1ffdd72cdaa569078a61,1,Nonna's Kitchen,Nonna's Kitchen,Pizza,78704,Austin,TX,0.15,true,1900-01-01,9999-12-31,Y
+05b2dbb543e58533aa959f67c2c623c0,41,Nonna's Kitchen (78701),Nonna's Kitchen,Pizza,78701,Austin,TX,0.15,true,1900-01-01,9999-12-31,Y
+c3915f0ca17b5cb949dbdc4623ed876d,11,"Nonna's Kitchen #2",Nonna's Kitchen,Pizza,33101,Miami,FL,0.18,true,1900-01-01,9999-12-31,Y
+dc74c896a7e36b26275f9d06919c47ae,33,"Patty Palace #4",Patty Palace,Burgers,02108,Boston,MA,0.12,true,1900-01-01,9999-12-31,Y
+b182be0c07415e3a06f58e51ddbc9361,32,"Sakura House #4",Sakura House,Sushi,97201,Portland,OR,0.18,true,1900-01-01,9999-12-31,Y
+fe9f5fe228702f31893b67f975e40b8b,6,Spice Route,Spice Route,Indian,78704,Austin,TX,0.12,false,1900-01-01,9999-12-31,Y
+a1fac38516aa77313c091598b39bf819,12,"Sakura House #2",Sakura House,Sushi,80202,Denver,CO,0.15,false,1900-01-01,9999-12-31,Y
+72716a04e78b9e707387b5c056d69470,38,"Smoke Stack #4",Smoke Stack,BBQ,78701,Austin,TX,0.12,false,1900-01-01,9999-12-31,Y

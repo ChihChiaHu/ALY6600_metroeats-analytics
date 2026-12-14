@@ -1,0 +1,114 @@
+// Paste into dbdiagram.io
+
+Table dim_date {
+  date_key int [pk]
+  full_date date
+  day_of_week int
+  day_name varchar(10)
+  is_weekend boolean
+  month_number int
+  month_name varchar(10)
+  year_month char(7)
+  quarter_number int
+  year_number int
+  is_complete_month boolean
+}
+
+Table dim_customer {
+  customer_key char(32) [pk]
+  customer_id int
+  first_name varchar(50)
+  last_name varchar(50)
+  customer_name varchar(101)
+  email varchar(100)
+  phone varchar(20)
+  zip "varchar(5) (T2)"
+  city "varchar(50) (T2)"
+  state "char(2) (T2)"
+  loyalty_tier "varchar(10) (T2)"
+  signup_date date
+  effective_date date
+  expiration_date date
+  is_current char(1)
+}
+
+Table dim_restaurant {
+  restaurant_key char(32) [pk]
+  restaurant_id int
+  restaurant_name varchar(100)
+  brand_name varchar(100)
+  cuisine varchar(30)
+  zip varchar(5)
+  city varchar(50)
+  state char(2)
+  commission_rate "decimal(4,2) (T2)"
+  is_active "boolean (T2)"
+  effective_date date
+  expiration_date date
+  is_current char(1)
+}
+
+Table dim_item {
+  item_key char(32) [pk]
+  item_id int
+  item_name varchar(50)
+  item_category varchar(30)
+  item_type varchar(10)
+  list_price decimal(6,2)
+  price_band varchar(15)
+}
+
+Table dim_driver {
+  driver_key char(32) [pk]
+  driver_id int
+  driver_name varchar(50)
+  vehicle_type varchar(20)
+  region varchar(20)
+  hire_date date
+  hire_year int
+  driver_status varchar(10)
+}
+
+Table fct_order_line {
+  order_line_key char(32) [pk]
+  date_key "int (FK)" [not null]
+  customer_key "char(32) (FK)" [not null]
+  restaurant_key "char(32) (FK)" [not null]
+  driver_key "char(32) (FK)" [not null]
+  item_key "char(32) (FK)" [not null]
+  order_id "int (DD)"
+  line_number "int (DD)"
+  payment_method "varchar(20) (DD)"
+  order_status "varchar(20) (DD)"
+  is_quantity_outlier boolean
+  is_reportable_sale boolean
+  quantity int
+  unit_price decimal(6,2)
+  gross_amount decimal(8,2)
+  discount_amount decimal(6,2)
+  net_amount decimal(9,2)
+  commission_amount decimal(12,4)
+}
+
+Table fct_order {
+  order_id "int (DD)" [pk]
+  date_key "int (FK)" [not null]
+  customer_key "char(32) (FK)" [not null]
+  restaurant_key "char(32) (FK)" [not null]
+  driver_key "char(32) (FK)" [not null]
+  payment_method "varchar(20) (DD)"
+  order_status "varchar(20) (DD)"
+  order_datetime timestamp
+  line_count int
+  tip_amount decimal(6,2)
+}
+
+Ref: fct_order_line.date_key > dim_date.date_key
+Ref: fct_order_line.customer_key > dim_customer.customer_key
+Ref: fct_order_line.restaurant_key > dim_restaurant.restaurant_key
+Ref: fct_order_line.driver_key > dim_driver.driver_key
+Ref: fct_order_line.item_key > dim_item.item_key
+Ref: fct_order.date_key > dim_date.date_key
+Ref: fct_order.customer_key > dim_customer.customer_key
+Ref: fct_order.restaurant_key > dim_restaurant.restaurant_key
+Ref: fct_order.driver_key > dim_driver.driver_key

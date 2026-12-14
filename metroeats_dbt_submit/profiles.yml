@@ -1,0 +1,13 @@
+metroeats:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: metroeats.duckdb
+      threads: 1
+    # Separate database file for the Type 2 demo, so the demo change never
+    # reaches the real tables.
+    demo:
+      type: duckdb
+      path: metroeats_demo.duckdb
+      threads: 1

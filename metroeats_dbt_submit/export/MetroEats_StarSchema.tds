@@ -1,0 +1,1473 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<datasource formatted-name="federated.0metroeats0star0schema" inline="false" source-platform="mac" version="18.1" xmlns:user="http://www.tableausoftware.com/xml/user">
+  <document-format-change-manifest>
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+  </document-format-change-manifest>
+  <connection class="federated">
+    <named-connections>
+      <named-connection caption="export" name="textscan.0metroeats0export0csv">
+        <connection class="textscan" directory="/Users/justinhu/Desktop/6600/Final Project/Milestone 3/M3_submission/metroeats_dbt/export" filename="fct_order_line.csv" password="" server="" />
+      </named-connection>
+    </named-connections>
+    <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection="textscan.0metroeats0export0csv" name="fct_order_line.csv" table="[fct_order_line#csv]" type="table">
+      <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+        <column datatype="string" name="order_line_key" ordinal="0" />
+        <column datatype="integer" name="date_key" ordinal="1" />
+        <column datatype="string" name="customer_key" ordinal="2" />
+        <column datatype="string" name="restaurant_key" ordinal="3" />
+        <column datatype="string" name="driver_key" ordinal="4" />
+        <column datatype="string" name="item_key" ordinal="5" />
+        <column datatype="integer" name="order_id" ordinal="6" />
+        <column datatype="integer" name="line_number" ordinal="7" />
+        <column datatype="string" name="payment_method" ordinal="8" />
+        <column datatype="string" name="order_status" ordinal="9" />
+        <column datatype="boolean" name="is_quantity_outlier" ordinal="10" />
+        <column datatype="boolean" name="is_reportable_sale" ordinal="11" />
+        <column datatype="integer" name="quantity" ordinal="12" />
+        <column datatype="real" name="unit_price" ordinal="13" />
+        <column datatype="real" name="gross_amount" ordinal="14" />
+        <column datatype="real" name="discount_amount" ordinal="15" />
+        <column datatype="real" name="net_amount" ordinal="16" />
+        <column datatype="real" name="commission_amount" ordinal="17" />
+      </columns>
+    </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+    <_.fcp.ObjectModelEncapsulateLegacy.true...relation type="collection">
+      <relation connection="textscan.0metroeats0export0csv" name="fct_order_line.csv" table="[fct_order_line#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="string" name="order_line_key" ordinal="0" />
+          <column datatype="integer" name="date_key" ordinal="1" />
+          <column datatype="string" name="customer_key" ordinal="2" />
+          <column datatype="string" name="restaurant_key" ordinal="3" />
+          <column datatype="string" name="driver_key" ordinal="4" />
+          <column datatype="string" name="item_key" ordinal="5" />
+          <column datatype="integer" name="order_id" ordinal="6" />
+          <column datatype="integer" name="line_number" ordinal="7" />
+          <column datatype="string" name="payment_method" ordinal="8" />
+          <column datatype="string" name="order_status" ordinal="9" />
+          <column datatype="boolean" name="is_quantity_outlier" ordinal="10" />
+          <column datatype="boolean" name="is_reportable_sale" ordinal="11" />
+          <column datatype="integer" name="quantity" ordinal="12" />
+          <column datatype="real" name="unit_price" ordinal="13" />
+          <column datatype="real" name="gross_amount" ordinal="14" />
+          <column datatype="real" name="discount_amount" ordinal="15" />
+          <column datatype="real" name="net_amount" ordinal="16" />
+          <column datatype="real" name="commission_amount" ordinal="17" />
+        </columns>
+      </relation>
+      <relation connection="textscan.0metroeats0export0csv" name="fct_order.csv" table="[fct_order#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="integer" name="order_id" ordinal="0" />
+          <column datatype="integer" name="date_key" ordinal="1" />
+          <column datatype="string" name="customer_key" ordinal="2" />
+          <column datatype="string" name="restaurant_key" ordinal="3" />
+          <column datatype="string" name="driver_key" ordinal="4" />
+          <column datatype="string" name="payment_method" ordinal="5" />
+          <column datatype="string" name="order_status" ordinal="6" />
+          <column datatype="datetime" name="order_datetime" ordinal="7" />
+          <column datatype="integer" name="line_count" ordinal="8" />
+          <column datatype="real" name="tip_amount" ordinal="9" />
+        </columns>
+      </relation>
+      <relation connection="textscan.0metroeats0export0csv" name="dim_date.csv" table="[dim_date#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="integer" name="date_key" ordinal="0" />
+          <column datatype="date" name="full_date" ordinal="1" />
+          <column datatype="integer" name="day_of_week" ordinal="2" />
+          <column datatype="string" name="day_name" ordinal="3" />
+          <column datatype="boolean" name="is_weekend" ordinal="4" />
+          <column datatype="integer" name="month_number" ordinal="5" />
+          <column datatype="string" name="month_name" ordinal="6" />
+          <column datatype="string" name="year_month" ordinal="7" />
+          <column datatype="integer" name="quarter_number" ordinal="8" />
+          <column datatype="integer" name="year_number" ordinal="9" />
+          <column datatype="boolean" name="is_complete_month" ordinal="10" />
+        </columns>
+      </relation>
+      <relation connection="textscan.0metroeats0export0csv" name="dim_restaurant.csv" table="[dim_restaurant#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="string" name="restaurant_key" ordinal="0" />
+          <column datatype="integer" name="restaurant_id" ordinal="1" />
+          <column datatype="string" name="restaurant_name" ordinal="2" />
+          <column datatype="string" name="brand_name" ordinal="3" />
+          <column datatype="string" name="cuisine" ordinal="4" />
+          <column datatype="string" name="zip" ordinal="5" />
+          <column datatype="string" name="city" ordinal="6" />
+          <column datatype="string" name="state" ordinal="7" />
+          <column datatype="real" name="commission_rate" ordinal="8" />
+          <column datatype="boolean" name="is_active" ordinal="9" />
+          <column datatype="date" name="effective_date" ordinal="10" />
+          <column datatype="date" name="expiration_date" ordinal="11" />
+          <column datatype="string" name="is_current" ordinal="12" />
+        </columns>
+      </relation>
+      <relation connection="textscan.0metroeats0export0csv" name="dim_customer.csv" table="[dim_customer#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="string" name="customer_key" ordinal="0" />
+          <column datatype="integer" name="customer_id" ordinal="1" />
+          <column datatype="string" name="first_name" ordinal="2" />
+          <column datatype="string" name="last_name" ordinal="3" />
+          <column datatype="string" name="customer_name" ordinal="4" />
+          <column datatype="string" name="email" ordinal="5" />
+          <column datatype="string" name="phone" ordinal="6" />
+          <column datatype="string" name="zip" ordinal="7" />
+          <column datatype="string" name="city" ordinal="8" />
+          <column datatype="string" name="state" ordinal="9" />
+          <column datatype="string" name="loyalty_tier" ordinal="10" />
+          <column datatype="date" name="signup_date" ordinal="11" />
+          <column datatype="date" name="effective_date" ordinal="12" />
+          <column datatype="date" name="expiration_date" ordinal="13" />
+          <column datatype="string" name="is_current" ordinal="14" />
+        </columns>
+      </relation>
+      <relation connection="textscan.0metroeats0export0csv" name="dim_item.csv" table="[dim_item#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="string" name="item_key" ordinal="0" />
+          <column datatype="integer" name="item_id" ordinal="1" />
+          <column datatype="string" name="item_name" ordinal="2" />
+          <column datatype="string" name="item_category" ordinal="3" />
+          <column datatype="string" name="item_type" ordinal="4" />
+          <column datatype="real" name="list_price" ordinal="5" />
+          <column datatype="string" name="price_band" ordinal="6" />
+        </columns>
+      </relation>
+      <relation connection="textscan.0metroeats0export0csv" name="dim_driver.csv" table="[dim_driver#csv]" type="table">
+        <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+          <column datatype="string" name="driver_key" ordinal="0" />
+          <column datatype="integer" name="driver_id" ordinal="1" />
+          <column datatype="string" name="driver_name" ordinal="2" />
+          <column datatype="string" name="vehicle_type" ordinal="3" />
+          <column datatype="string" name="region" ordinal="4" />
+          <column datatype="date" name="hire_date" ordinal="5" />
+          <column datatype="integer" name="hire_year" ordinal="6" />
+          <column datatype="string" name="driver_status" ordinal="7" />
+        </columns>
+      </relation>
+    </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+    <cols>
+      <map key="[order_line_key]" value="[fct_order_line.csv].[order_line_key]" />
+      <map key="[date_key]" value="[fct_order_line.csv].[date_key]" />
+      <map key="[customer_key]" value="[fct_order_line.csv].[customer_key]" />
+      <map key="[restaurant_key]" value="[fct_order_line.csv].[restaurant_key]" />
+      <map key="[driver_key]" value="[fct_order_line.csv].[driver_key]" />
+      <map key="[item_key]" value="[fct_order_line.csv].[item_key]" />
+      <map key="[order_id]" value="[fct_order_line.csv].[order_id]" />
+      <map key="[line_number]" value="[fct_order_line.csv].[line_number]" />
+      <map key="[payment_method]" value="[fct_order_line.csv].[payment_method]" />
+      <map key="[order_status]" value="[fct_order_line.csv].[order_status]" />
+      <map key="[is_quantity_outlier]" value="[fct_order_line.csv].[is_quantity_outlier]" />
+      <map key="[is_reportable_sale]" value="[fct_order_line.csv].[is_reportable_sale]" />
+      <map key="[quantity]" value="[fct_order_line.csv].[quantity]" />
+      <map key="[unit_price]" value="[fct_order_line.csv].[unit_price]" />
+      <map key="[gross_amount]" value="[fct_order_line.csv].[gross_amount]" />
+      <map key="[discount_amount]" value="[fct_order_line.csv].[discount_amount]" />
+      <map key="[net_amount]" value="[fct_order_line.csv].[net_amount]" />
+      <map key="[commission_amount]" value="[fct_order_line.csv].[commission_amount]" />
+      <map key="[order_id (fct_order.csv)]" value="[fct_order.csv].[order_id]" />
+      <map key="[date_key (fct_order.csv)]" value="[fct_order.csv].[date_key]" />
+      <map key="[customer_key (fct_order.csv)]" value="[fct_order.csv].[customer_key]" />
+      <map key="[restaurant_key (fct_order.csv)]" value="[fct_order.csv].[restaurant_key]" />
+      <map key="[driver_key (fct_order.csv)]" value="[fct_order.csv].[driver_key]" />
+      <map key="[payment_method (fct_order.csv)]" value="[fct_order.csv].[payment_method]" />
+      <map key="[order_status (fct_order.csv)]" value="[fct_order.csv].[order_status]" />
+      <map key="[order_datetime]" value="[fct_order.csv].[order_datetime]" />
+      <map key="[line_count]" value="[fct_order.csv].[line_count]" />
+      <map key="[tip_amount]" value="[fct_order.csv].[tip_amount]" />
+      <map key="[date_key (dim_date.csv)]" value="[dim_date.csv].[date_key]" />
+      <map key="[full_date]" value="[dim_date.csv].[full_date]" />
+      <map key="[day_of_week]" value="[dim_date.csv].[day_of_week]" />
+      <map key="[day_name]" value="[dim_date.csv].[day_name]" />
+      <map key="[is_weekend]" value="[dim_date.csv].[is_weekend]" />
+      <map key="[month_number]" value="[dim_date.csv].[month_number]" />
+      <map key="[month_name]" value="[dim_date.csv].[month_name]" />
+      <map key="[year_month]" value="[dim_date.csv].[year_month]" />
+      <map key="[quarter_number]" value="[dim_date.csv].[quarter_number]" />
+      <map key="[year_number]" value="[dim_date.csv].[year_number]" />
+      <map key="[is_complete_month]" value="[dim_date.csv].[is_complete_month]" />
+      <map key="[restaurant_key (dim_restaurant.csv)]" value="[dim_restaurant.csv].[restaurant_key]" />
+      <map key="[restaurant_id]" value="[dim_restaurant.csv].[restaurant_id]" />
+      <map key="[restaurant_name]" value="[dim_restaurant.csv].[restaurant_name]" />
+      <map key="[brand_name]" value="[dim_restaurant.csv].[brand_name]" />
+      <map key="[cuisine]" value="[dim_restaurant.csv].[cuisine]" />
+      <map key="[zip]" value="[dim_restaurant.csv].[zip]" />
+      <map key="[city]" value="[dim_restaurant.csv].[city]" />
+      <map key="[state]" value="[dim_restaurant.csv].[state]" />
+      <map key="[commission_rate]" value="[dim_restaurant.csv].[commission_rate]" />
+      <map key="[is_active]" value="[dim_restaurant.csv].[is_active]" />
+      <map key="[effective_date]" value="[dim_restaurant.csv].[effective_date]" />
+      <map key="[expiration_date]" value="[dim_restaurant.csv].[expiration_date]" />
+      <map key="[is_current]" value="[dim_restaurant.csv].[is_current]" />
+      <map key="[customer_key (dim_customer.csv)]" value="[dim_customer.csv].[customer_key]" />
+      <map key="[customer_id]" value="[dim_customer.csv].[customer_id]" />
+      <map key="[first_name]" value="[dim_customer.csv].[first_name]" />
+      <map key="[last_name]" value="[dim_customer.csv].[last_name]" />
+      <map key="[customer_name]" value="[dim_customer.csv].[customer_name]" />
+      <map key="[email]" value="[dim_customer.csv].[email]" />
+      <map key="[phone]" value="[dim_customer.csv].[phone]" />
+      <map key="[zip (dim_customer.csv)]" value="[dim_customer.csv].[zip]" />
+      <map key="[city (dim_customer.csv)]" value="[dim_customer.csv].[city]" />
+      <map key="[state (dim_customer.csv)]" value="[dim_customer.csv].[state]" />
+      <map key="[loyalty_tier]" value="[dim_customer.csv].[loyalty_tier]" />
+      <map key="[signup_date]" value="[dim_customer.csv].[signup_date]" />
+      <map key="[effective_date (dim_customer.csv)]" value="[dim_customer.csv].[effective_date]" />
+      <map key="[expiration_date (dim_customer.csv)]" value="[dim_customer.csv].[expiration_date]" />
+      <map key="[is_current (dim_customer.csv)]" value="[dim_customer.csv].[is_current]" />
+      <map key="[item_key (dim_item.csv)]" value="[dim_item.csv].[item_key]" />
+      <map key="[item_id]" value="[dim_item.csv].[item_id]" />
+      <map key="[item_name]" value="[dim_item.csv].[item_name]" />
+      <map key="[item_category]" value="[dim_item.csv].[item_category]" />
+      <map key="[item_type]" value="[dim_item.csv].[item_type]" />
+      <map key="[list_price]" value="[dim_item.csv].[list_price]" />
+      <map key="[price_band]" value="[dim_item.csv].[price_band]" />
+      <map key="[driver_key (dim_driver.csv)]" value="[dim_driver.csv].[driver_key]" />
+      <map key="[driver_id]" value="[dim_driver.csv].[driver_id]" />
+      <map key="[driver_name]" value="[dim_driver.csv].[driver_name]" />
+      <map key="[vehicle_type]" value="[dim_driver.csv].[vehicle_type]" />
+      <map key="[region]" value="[dim_driver.csv].[region]" />
+      <map key="[hire_date]" value="[dim_driver.csv].[hire_date]" />
+      <map key="[hire_year]" value="[dim_driver.csv].[hire_year]" />
+      <map key="[driver_status]" value="[dim_driver.csv].[driver_status]" />
+    </cols>
+    <metadata-records>
+      <metadata-record class="column">
+        <remote-name>order_line_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[order_line_key]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>order_line_key</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>date_key</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[date_key]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>date_key</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>customer_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[customer_key]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>customer_key</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>restaurant_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[restaurant_key]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>restaurant_key</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>driver_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[driver_key]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>driver_key</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>item_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[item_key]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>item_key</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>order_id</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[order_id]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>order_id</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>line_number</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[line_number]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>line_number</remote-alias>
+        <ordinal>7</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>payment_method</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[payment_method]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>payment_method</remote-alias>
+        <ordinal>8</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>order_status</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[order_status]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>order_status</remote-alias>
+        <ordinal>9</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_quantity_outlier</remote-name>
+        <remote-type>11</remote-type>
+        <local-name>[is_quantity_outlier]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>is_quantity_outlier</remote-alias>
+        <ordinal>10</ordinal>
+        <local-type>boolean</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_reportable_sale</remote-name>
+        <remote-type>11</remote-type>
+        <local-name>[is_reportable_sale]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>is_reportable_sale</remote-alias>
+        <ordinal>11</ordinal>
+        <local-type>boolean</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>quantity</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[quantity]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>quantity</remote-alias>
+        <ordinal>12</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>unit_price</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[unit_price]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>unit_price</remote-alias>
+        <ordinal>13</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>gross_amount</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[gross_amount]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>gross_amount</remote-alias>
+        <ordinal>14</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>discount_amount</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[discount_amount]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>discount_amount</remote-alias>
+        <ordinal>15</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>net_amount</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[net_amount]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>net_amount</remote-alias>
+        <ordinal>16</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>commission_amount</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[commission_amount]</local-name>
+        <parent-name>[fct_order_line.csv]</parent-name>
+        <remote-alias>commission_amount</remote-alias>
+        <ordinal>17</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>order_id</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[order_id (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>order_id</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>date_key</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[date_key (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>date_key</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>customer_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[customer_key (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>customer_key</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>restaurant_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[restaurant_key (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>restaurant_key</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>driver_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[driver_key (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>driver_key</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>payment_method</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[payment_method (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>payment_method</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>order_status</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[order_status (fct_order.csv)]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>order_status</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>order_datetime</remote-name>
+        <remote-type>135</remote-type>
+        <local-name>[order_datetime]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>order_datetime</remote-alias>
+        <ordinal>7</ordinal>
+        <local-type>datetime</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>line_count</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[line_count]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>line_count</remote-alias>
+        <ordinal>8</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>tip_amount</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[tip_amount]</local-name>
+        <parent-name>[fct_order.csv]</parent-name>
+        <remote-alias>tip_amount</remote-alias>
+        <ordinal>9</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[fct_order.csv_D8FE1913B0C41C134674682C040C280F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>date_key</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[date_key (dim_date.csv)]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>date_key</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>full_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[full_date]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>full_date</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>day_of_week</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[day_of_week]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>day_of_week</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>day_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[day_name]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>day_name</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_weekend</remote-name>
+        <remote-type>11</remote-type>
+        <local-name>[is_weekend]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>is_weekend</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>boolean</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>month_number</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[month_number]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>month_number</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>month_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[month_name]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>month_name</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>year_month</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[year_month]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>year_month</remote-alias>
+        <ordinal>7</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>quarter_number</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[quarter_number]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>quarter_number</remote-alias>
+        <ordinal>8</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>year_number</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[year_number]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>year_number</remote-alias>
+        <ordinal>9</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_complete_month</remote-name>
+        <remote-type>11</remote-type>
+        <local-name>[is_complete_month]</local-name>
+        <parent-name>[dim_date.csv]</parent-name>
+        <remote-alias>is_complete_month</remote-alias>
+        <ordinal>10</ordinal>
+        <local-type>boolean</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_date.csv_39AA95730907FC94DBB31B66E11AC77F]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>restaurant_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[restaurant_key (dim_restaurant.csv)]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>restaurant_key</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>restaurant_id</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[restaurant_id]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>restaurant_id</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>restaurant_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[restaurant_name]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>restaurant_name</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>brand_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[brand_name]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>brand_name</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>cuisine</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[cuisine]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>cuisine</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>zip</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[zip]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>zip</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>city</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[city]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>city</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>state</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[state]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>state</remote-alias>
+        <ordinal>7</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>commission_rate</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[commission_rate]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>commission_rate</remote-alias>
+        <ordinal>8</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_active</remote-name>
+        <remote-type>11</remote-type>
+        <local-name>[is_active]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>is_active</remote-alias>
+        <ordinal>9</ordinal>
+        <local-type>boolean</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>effective_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[effective_date]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>effective_date</remote-alias>
+        <ordinal>10</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>expiration_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[expiration_date]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>expiration_date</remote-alias>
+        <ordinal>11</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_current</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[is_current]</local-name>
+        <parent-name>[dim_restaurant.csv]</parent-name>
+        <remote-alias>is_current</remote-alias>
+        <ordinal>12</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>customer_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[customer_key (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>customer_key</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>customer_id</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[customer_id]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>customer_id</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>first_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[first_name]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>first_name</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>last_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[last_name]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>last_name</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>customer_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[customer_name]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>customer_name</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>email</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[email]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>email</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>phone</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[phone]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>phone</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>zip</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[zip (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>zip</remote-alias>
+        <ordinal>7</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>city</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[city (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>city</remote-alias>
+        <ordinal>8</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>state</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[state (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>state</remote-alias>
+        <ordinal>9</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>loyalty_tier</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[loyalty_tier]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>loyalty_tier</remote-alias>
+        <ordinal>10</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>signup_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[signup_date]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>signup_date</remote-alias>
+        <ordinal>11</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>effective_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[effective_date (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>effective_date</remote-alias>
+        <ordinal>12</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>expiration_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[expiration_date (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>expiration_date</remote-alias>
+        <ordinal>13</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>is_current</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[is_current (dim_customer.csv)]</local-name>
+        <parent-name>[dim_customer.csv]</parent-name>
+        <remote-alias>is_current</remote-alias>
+        <ordinal>14</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>item_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[item_key (dim_item.csv)]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>item_key</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>item_id</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[item_id]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>item_id</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>item_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[item_name]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>item_name</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>item_category</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[item_category]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>item_category</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>item_type</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[item_type]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>item_type</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>list_price</remote-name>
+        <remote-type>5</remote-type>
+        <local-name>[list_price]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>list_price</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>real</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>price_band</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[price_band]</local-name>
+        <parent-name>[dim_item.csv]</parent-name>
+        <remote-alias>price_band</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_item.csv_0CF43AE417922F0F311115B45B95A1B0]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>driver_key</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[driver_key (dim_driver.csv)]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>driver_key</remote-alias>
+        <ordinal>0</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>driver_id</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[driver_id]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>driver_id</remote-alias>
+        <ordinal>1</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>driver_name</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[driver_name]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>driver_name</remote-alias>
+        <ordinal>2</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>vehicle_type</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[vehicle_type]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>vehicle_type</remote-alias>
+        <ordinal>3</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>region</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[region]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>region</remote-alias>
+        <ordinal>4</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>hire_date</remote-name>
+        <remote-type>133</remote-type>
+        <local-name>[hire_date]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>hire_date</remote-alias>
+        <ordinal>5</ordinal>
+        <local-type>date</local-type>
+        <aggregation>Year</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>hire_year</remote-name>
+        <remote-type>20</remote-type>
+        <local-name>[hire_year]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>hire_year</remote-alias>
+        <ordinal>6</ordinal>
+        <local-type>integer</local-type>
+        <aggregation>Sum</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+      <metadata-record class="column">
+        <remote-name>driver_status</remote-name>
+        <remote-type>129</remote-type>
+        <local-name>[driver_status]</local-name>
+        <parent-name>[dim_driver.csv]</parent-name>
+        <remote-alias>driver_status</remote-alias>
+        <ordinal>7</ordinal>
+        <local-type>string</local-type>
+        <aggregation>Count</aggregation>
+        <contains-null>true</contains-null>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+      </metadata-record>
+    </metadata-records>
+  </connection>
+  <aliases enabled="yes" />
+  <column datatype="integer" name="[date_key]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[order_id]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[line_number]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[order_id (fct_order.csv)]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[date_key (fct_order.csv)]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[date_key (dim_date.csv)]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[day_of_week]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[month_number]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[quarter_number]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[year_number]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[restaurant_id]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[customer_id]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[item_id]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[driver_id]" role="dimension" type="ordinal" />
+  <column datatype="integer" name="[hire_year]" role="dimension" type="ordinal" />
+  <column caption="Revenue" datatype="real" name="[Calculation_rev]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="SUM(IF [is_reportable_sale] THEN [gross_amount] END)" />
+  </column>
+  <column caption="Net Revenue" datatype="real" name="[Calculation_net]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="SUM(IF [is_reportable_sale] THEN [net_amount] END)" />
+  </column>
+  <column caption="Commission" datatype="real" name="[Calculation_comm]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="SUM(IF [is_reportable_sale] THEN [commission_amount] END)" />
+  </column>
+  <column caption="Commission %" datatype="real" name="[Calculation_commpct]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="[Calculation_comm] / [Calculation_rev]" />
+  </column>
+  <column caption="Orders" datatype="integer" name="[Calculation_orders]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="COUNTD(IF [is_reportable_sale] THEN [order_id] END)" />
+  </column>
+  <column caption="Tips" datatype="real" name="[Calculation_tips]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="SUM(IF [order_status (fct_order.csv)] = &quot;Delivered&quot; THEN [tip_amount] END)" />
+  </column>
+  <column caption="Revenue 3M MA" datatype="real" name="[Calculation_ma3]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="IF INDEX() &gt;= 3 THEN WINDOW_AVG([Calculation_rev], -2, 0) END" />
+  </column>
+  <column caption="Rank In Cuisine" datatype="integer" name="[Calculation_rank]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="RANK([Calculation_rev])" />
+  </column>
+  <column caption="Revenue per Customer" datatype="real" name="[Calculation_rpc]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="[Calculation_rev] / COUNTD(IF [is_reportable_sale] THEN [customer_key] END)" />
+  </column>
+  <column caption="Delivered Orders" datatype="integer" name="[Calculation_dlv]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="COUNTD(IF [order_status (fct_order.csv)] = &quot;Delivered&quot; THEN [order_id (fct_order.csv)] END)" />
+  </column>
+  <column caption="First Order" datatype="date" name="[Calculation_first]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="MIN(IF [order_status (fct_order.csv)] = &quot;Delivered&quot; THEN DATE([order_datetime]) END)" />
+  </column>
+  <column caption="Last Order" datatype="date" name="[Calculation_last]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="MAX(IF [order_status (fct_order.csv)] = &quot;Delivered&quot; THEN DATE([order_datetime]) END)" />
+  </column>
+  <column caption="Data End Date" datatype="date" name="[Calculation_end]" role="dimension" type="ordinal">
+    <calculation class="tableau" formula="{ MAX(IF [order_status (fct_order.csv)] = &quot;Delivered&quot; THEN DATE([order_datetime]) END) }" />
+  </column>
+  <column caption="Usual Gap Days" datatype="real" name="[Calculation_gap]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="DATEDIFF(&quot;day&quot;, [Calculation_first], [Calculation_last]) / ([Calculation_dlv] - 1)" />
+  </column>
+  <column caption="Days Silent" datatype="integer" name="[Calculation_silent]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="DATEDIFF(&quot;day&quot;, [Calculation_last], MAX([Calculation_end]))" />
+  </column>
+  <column caption="Silence Ratio" datatype="real" name="[Calculation_ratio]" role="measure" type="quantitative">
+    <calculation class="tableau" formula="[Calculation_silent] / [Calculation_gap]" />
+  </column>
+  <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    <objects>
+      <object caption="fct_order_line.csv" id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="fct_order_line.csv" table="[fct_order_line#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="string" name="order_line_key" ordinal="0" />
+              <column datatype="integer" name="date_key" ordinal="1" />
+              <column datatype="string" name="customer_key" ordinal="2" />
+              <column datatype="string" name="restaurant_key" ordinal="3" />
+              <column datatype="string" name="driver_key" ordinal="4" />
+              <column datatype="string" name="item_key" ordinal="5" />
+              <column datatype="integer" name="order_id" ordinal="6" />
+              <column datatype="integer" name="line_number" ordinal="7" />
+              <column datatype="string" name="payment_method" ordinal="8" />
+              <column datatype="string" name="order_status" ordinal="9" />
+              <column datatype="boolean" name="is_quantity_outlier" ordinal="10" />
+              <column datatype="boolean" name="is_reportable_sale" ordinal="11" />
+              <column datatype="integer" name="quantity" ordinal="12" />
+              <column datatype="real" name="unit_price" ordinal="13" />
+              <column datatype="real" name="gross_amount" ordinal="14" />
+              <column datatype="real" name="discount_amount" ordinal="15" />
+              <column datatype="real" name="net_amount" ordinal="16" />
+              <column datatype="real" name="commission_amount" ordinal="17" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+      <object caption="fct_order.csv" id="fct_order.csv_D8FE1913B0C41C134674682C040C280F">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="fct_order.csv" table="[fct_order#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="integer" name="order_id" ordinal="0" />
+              <column datatype="integer" name="date_key" ordinal="1" />
+              <column datatype="string" name="customer_key" ordinal="2" />
+              <column datatype="string" name="restaurant_key" ordinal="3" />
+              <column datatype="string" name="driver_key" ordinal="4" />
+              <column datatype="string" name="payment_method" ordinal="5" />
+              <column datatype="string" name="order_status" ordinal="6" />
+              <column datatype="datetime" name="order_datetime" ordinal="7" />
+              <column datatype="integer" name="line_count" ordinal="8" />
+              <column datatype="real" name="tip_amount" ordinal="9" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+      <object caption="dim_date.csv" id="dim_date.csv_39AA95730907FC94DBB31B66E11AC77F">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="dim_date.csv" table="[dim_date#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="integer" name="date_key" ordinal="0" />
+              <column datatype="date" name="full_date" ordinal="1" />
+              <column datatype="integer" name="day_of_week" ordinal="2" />
+              <column datatype="string" name="day_name" ordinal="3" />
+              <column datatype="boolean" name="is_weekend" ordinal="4" />
+              <column datatype="integer" name="month_number" ordinal="5" />
+              <column datatype="string" name="month_name" ordinal="6" />
+              <column datatype="string" name="year_month" ordinal="7" />
+              <column datatype="integer" name="quarter_number" ordinal="8" />
+              <column datatype="integer" name="year_number" ordinal="9" />
+              <column datatype="boolean" name="is_complete_month" ordinal="10" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+      <object caption="dim_restaurant.csv" id="dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="dim_restaurant.csv" table="[dim_restaurant#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="string" name="restaurant_key" ordinal="0" />
+              <column datatype="integer" name="restaurant_id" ordinal="1" />
+              <column datatype="string" name="restaurant_name" ordinal="2" />
+              <column datatype="string" name="brand_name" ordinal="3" />
+              <column datatype="string" name="cuisine" ordinal="4" />
+              <column datatype="string" name="zip" ordinal="5" />
+              <column datatype="string" name="city" ordinal="6" />
+              <column datatype="string" name="state" ordinal="7" />
+              <column datatype="real" name="commission_rate" ordinal="8" />
+              <column datatype="boolean" name="is_active" ordinal="9" />
+              <column datatype="date" name="effective_date" ordinal="10" />
+              <column datatype="date" name="expiration_date" ordinal="11" />
+              <column datatype="string" name="is_current" ordinal="12" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+      <object caption="dim_customer.csv" id="dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="dim_customer.csv" table="[dim_customer#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="string" name="customer_key" ordinal="0" />
+              <column datatype="integer" name="customer_id" ordinal="1" />
+              <column datatype="string" name="first_name" ordinal="2" />
+              <column datatype="string" name="last_name" ordinal="3" />
+              <column datatype="string" name="customer_name" ordinal="4" />
+              <column datatype="string" name="email" ordinal="5" />
+              <column datatype="string" name="phone" ordinal="6" />
+              <column datatype="string" name="zip" ordinal="7" />
+              <column datatype="string" name="city" ordinal="8" />
+              <column datatype="string" name="state" ordinal="9" />
+              <column datatype="string" name="loyalty_tier" ordinal="10" />
+              <column datatype="date" name="signup_date" ordinal="11" />
+              <column datatype="date" name="effective_date" ordinal="12" />
+              <column datatype="date" name="expiration_date" ordinal="13" />
+              <column datatype="string" name="is_current" ordinal="14" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+      <object caption="dim_item.csv" id="dim_item.csv_0CF43AE417922F0F311115B45B95A1B0">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="dim_item.csv" table="[dim_item#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="string" name="item_key" ordinal="0" />
+              <column datatype="integer" name="item_id" ordinal="1" />
+              <column datatype="string" name="item_name" ordinal="2" />
+              <column datatype="string" name="item_category" ordinal="3" />
+              <column datatype="string" name="item_type" ordinal="4" />
+              <column datatype="real" name="list_price" ordinal="5" />
+              <column datatype="string" name="price_band" ordinal="6" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+      <object caption="dim_driver.csv" id="dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD">
+        <properties context="">
+          <relation connection="textscan.0metroeats0export0csv" name="dim_driver.csv" table="[dim_driver#csv]" type="table">
+            <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+              <column datatype="string" name="driver_key" ordinal="0" />
+              <column datatype="integer" name="driver_id" ordinal="1" />
+              <column datatype="string" name="driver_name" ordinal="2" />
+              <column datatype="string" name="vehicle_type" ordinal="3" />
+              <column datatype="string" name="region" ordinal="4" />
+              <column datatype="date" name="hire_date" ordinal="5" />
+              <column datatype="integer" name="hire_year" ordinal="6" />
+              <column datatype="string" name="driver_status" ordinal="7" />
+            </columns>
+          </relation>
+        </properties>
+      </object>
+    </objects>
+    <relationships>
+      <relationship>
+        <expression op="=">
+          <expression op="[date_key]" />
+          <expression op="[date_key (dim_date.csv)]" />
+        </expression>
+        <first-end-point object-id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250" />
+        <second-end-point object-id="dim_date.csv_39AA95730907FC94DBB31B66E11AC77F" />
+      </relationship>
+      <relationship>
+        <expression op="=">
+          <expression op="[restaurant_key]" />
+          <expression op="[restaurant_key (dim_restaurant.csv)]" />
+        </expression>
+        <first-end-point object-id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250" />
+        <second-end-point object-id="dim_restaurant.csv_A2A7DF00D7F471B138F95E9E2C8A4443" />
+      </relationship>
+      <relationship>
+        <expression op="=">
+          <expression op="[customer_key]" />
+          <expression op="[customer_key (dim_customer.csv)]" />
+        </expression>
+        <first-end-point object-id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250" />
+        <second-end-point object-id="dim_customer.csv_0E87ABFF5182B3B4B504E30CF497BDEF" />
+      </relationship>
+      <relationship>
+        <expression op="=">
+          <expression op="[item_key]" />
+          <expression op="[item_key (dim_item.csv)]" />
+        </expression>
+        <first-end-point object-id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250" />
+        <second-end-point object-id="dim_item.csv_0CF43AE417922F0F311115B45B95A1B0" />
+      </relationship>
+      <relationship>
+        <expression op="=">
+          <expression op="[driver_key]" />
+          <expression op="[driver_key (dim_driver.csv)]" />
+        </expression>
+        <first-end-point object-id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250" />
+        <second-end-point object-id="dim_driver.csv_BBAA6ABDA3745AFCE0A5B0F9AC35EFDD" />
+      </relationship>
+      <relationship>
+        <expression op="=">
+          <expression op="[order_id]" />
+          <expression op="[order_id (fct_order.csv)]" />
+        </expression>
+        <first-end-point object-id="fct_order_line.csv_C3670E0C99E59D6781A5CB75C21BF250" />
+        <second-end-point object-id="fct_order.csv_D8FE1913B0C41C134674682C040C280F" />
+      </relationship>
+    </relationships>
+  </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+</datasource>

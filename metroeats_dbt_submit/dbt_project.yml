@@ -1,0 +1,27 @@
+name: metroeats
+version: "1.0.0"
+config-version: 2
+profile: metroeats
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+vars:
+  # Date of the source extract, used as the SCD Type 2 change date.
+  # The files have no extract date, so this is an assumption: the end of
+  # the month of the latest date in the data (signup_date 2025-06-02).
+  extract_date: "2025-06-30"
+  # Which customers file to read. Only changed for the Type 2 demo.
+  customers_file: customers
+
+models:
+  metroeats:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

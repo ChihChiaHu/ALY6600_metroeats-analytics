@@ -1,0 +1,201 @@
+customer_key,customer_id,first_name,last_name,customer_name,email,phone,zip,city,state,loyalty_tier,signup_date,effective_date,expiration_date,is_current
+d4dfe0d38ada1ffdd72cdaa569078a61,1,Max,Nguyen,Max Nguyen,max.nguyen1@example.com,(387) 555-6470,33101,Miami,FL,Bronze,2024-05-18,1900-01-01,9999-12-31,Y
+14c0e5f8cddbd6fdcda779fa08f84b49,2,Mia,Santos,Mia Santos,mia.santos2@example.com,(470) 555-2354,94103,San Francisco,CA,Bronze,2024-02-19,1900-01-01,9999-12-31,Y
+8ad811ba1c57ee58c27357f6301412e2,3,Max,Jones,Max Jones,max.jones3@example.com,(563) 555-6393,78701,Austin,TX,Silver,2025-03-25,1900-01-01,9999-12-31,Y
+a8a45f512cce29b9cd42c959943179a7,4,Ava,Adams,Ava Adams,ava.adams4@example.com,,78704,Austin,TX,Bronze,2024-09-28,1900-01-01,9999-12-31,Y
+1c210acde45d0c229170308629bf6aad,5,Jack,Ito,Jack Ito,jack.ito5@example.com,(664) 555-2205,78704,Austin,TX,Gold,2024-03-27,1900-01-01,9999-12-31,Y
+fe9f5fe228702f31893b67f975e40b8b,6,Emma,Haddad,Emma Haddad,emma.haddad6@example.com,,02108,Boston,MA,Gold,2024-10-07,1900-01-01,9999-12-31,Y
+1c9baeb904e9cdde4e06bce0c8c1974e,7,Eli,Lopez,Eli Lopez,eli.lopez7@example.com,(337) 555-9930,94103,San Francisco,CA,Bronze,2024-08-24,1900-01-01,9999-12-31,Y
+d3edbd2f740479aff6ff80463ff40ee6,8,Liam,Evans,Liam Evans,liam.evans8@example.com,(388) 555-2978,60601,Chicago,IL,Gold,2025-03-22,1900-01-01,9999-12-31,Y
+840ae7d750f8c9241c7e890b94b99b22,9,Leo,Jones,Leo Jones,leo.jones9@example.com,,78704,Austin,TX,Silver,2025-02-05,1900-01-01,9999-12-31,Y
+63aa6821c3b793996b1bc0f84e41cb1b,10,Lily,Reed,Lily Reed,lily.reed10@example.com,(962) 555-8914,78704,Austin,TX,Bronze,2024-02-17,1900-01-01,9999-12-31,Y
+c3915f0ca17b5cb949dbdc4623ed876d,11,Sean,Haddad,Sean Haddad,sean.haddad11@example.com,(471) 555-9146,94103,San Francisco,CA,Bronze,2024-03-01,1900-01-01,9999-12-31,Y
+a1fac38516aa77313c091598b39bf819,12,Cole,Kim,Cole Kim,cole.kim12@example.com,(600) 555-2651,02108,Boston,MA,Bronze,2024-05-24,1900-01-01,9999-12-31,Y
+86408ef07b2511cfa4f85eaa7d20cf5b,13,Sean,Ortiz,Sean Ortiz,sean.ortiz13@example.com,(680) 555-2229,02108,Boston,MA,Silver,2023-03-11,1900-01-01,9999-12-31,Y
+e208133f0bdbfda46f7a8076ccae46f6,14,Eli,Santos,Eli Santos,eli.santos14@example.com,,97201,Portland,OR,Silver,2023-02-20,1900-01-01,9999-12-31,Y
+ed5681090aa6027d75db310b5b8b1924,15,Leo,Jones,Leo Jones,leo.jones15@example.com,(533) 555-7898,60601,Chicago,IL,Bronze,2024-08-03,1900-01-01,9999-12-31,Y
+4fef7aff13f81299f076594321a96096,16,Sofia,Foster,Sofia Foster,sofia.foster16@example.com,(851) 555-4189,80202,Denver,CO,Bronze,2023-07-23,1900-01-01,9999-12-31,Y
+cfb4f6470c29f9cd7a4eed3a3c17f900,17,Sofia,Ward,Sofia Ward,sofia.ward17@example.com,(561) 555-5225,02108,Boston,MA,Gold,2024-12-08,1900-01-01,9999-12-31,Y
+152287af7bebfee408d53df4d408ee81,18,Sam,Lopez,Sam Lopez,sam.lopez18@example.com,(251) 555-2185,78701,Austin,TX,Gold,2025-05-03,1900-01-01,9999-12-31,Y
+b39b05714be126e19b2bbf49700fcd97,19,Max,Reed,Max Reed,max.reed19@example.com,(974) 555-8273,02108,Boston,MA,Gold,2023-09-20,1900-01-01,9999-12-31,Y
+34ab5d1b08d49caf092adeb7c71ee8a0,20,Ava,Ortiz,Ava Ortiz,ava.ortiz20@example.com,(241) 555-3899,33101,Miami,FL,Gold,2024-10-30,1900-01-01,9999-12-31,Y
+5c5c35ec31daf4048ff872fb7cc560d0,21,Sara,Nguyen,Sara Nguyen,sara.nguyen21@example.com,(319) 555-1662,85001,Phoenix,AZ,Gold,2025-02-20,1900-01-01,9999-12-31,Y
+0804549efc0d07a002532eebc72f3a8a,22,Jack,Stone,Jack Stone,jack.stone22@example.com,(366) 555-6071,78704,Austin,TX,Bronze,2024-01-17,1900-01-01,9999-12-31,Y
+69dd9ee88bc4515c162dfd91b2dca992,23,Liam,Ito,Liam Ito,liam.ito23@example.com,(530) 555-7654,85001,Phoenix,AZ,Bronze,2024-12-26,1900-01-01,9999-12-31,Y
+3282489d495400e8ff0ae493c4433af2,24,Nora,Evans,Nora Evans,,(451) 555-1351,80202,Denver,CO,Silver,2025-06-02,1900-01-01,9999-12-31,Y
+5c46219370a4a98cadbb813dc6c4bb4b,25,Sofia,Diaz,Sofia Diaz,sofia.diaz25@example.com,(369) 555-2763,33101,Miami,FL,Gold,2025-04-15,1900-01-01,9999-12-31,Y
+16b96c4e76beae6eb11690fd2dee3a05,26,Eli,Hughes,Eli Hughes,eli.hughes26@example.com,(268) 555-5415,85001,Phoenix,AZ,Silver,2025-01-27,1900-01-01,9999-12-31,Y
+7a16a9a4c87fd45319d7a456eb9fe6fd,27,Ana,Jones,Ana Jones,ana.jones27@example.com,(627) 555-6082,02108,Boston,MA,Bronze,2024-08-29,1900-01-01,9999-12-31,Y
+91eb6e28cbe89d7224e8cccadacbb29c,28,Maya,Kim,Maya Kim,maya.kim28@example.com,(369) 555-2341,33101,Miami,FL,Silver,2023-06-27,1900-01-01,9999-12-31,Y
+c7ac7202219704a6a081ec2a56bdff6e,29,Lily,Quinn,Lily Quinn,,(862) 555-8092,78701,Austin,TX,Silver,2023-04-02,1900-01-01,9999-12-31,Y
+b88adaf576b98ee9d5ece75d9b1b5d74,30,Owen,Diaz,Owen Diaz,owen.diaz30@example.com,,60601,Chicago,IL,Silver,2023-01-24,1900-01-01,9999-12-31,Y
+83761b3a557b847bc86cc3b06bcb4b5f,31,Maya,Hughes,Maya Hughes,maya.hughes31@example.com,(382) 555-3728,78704,Austin,TX,Bronze,2023-02-28,1900-01-01,9999-12-31,Y
+b182be0c07415e3a06f58e51ddbc9361,32,Owen,Foster,Owen Foster,owen.foster32@example.com,,85001,Phoenix,AZ,Gold,2024-05-15,1900-01-01,9999-12-31,Y
+dc74c896a7e36b26275f9d06919c47ae,33,Ava,Reed,Ava Reed,ava.reed33@example.com,(493) 555-1072,78701,Austin,TX,Gold,2025-03-30,1900-01-01,9999-12-31,Y
+fe897a2c87def5345ddcf08fc1005971,34,Ana,Ward,Ana Ward,,(758) 555-9354,33101,Miami,FL,Gold,2024-12-25,1900-01-01,9999-12-31,Y
+760da2dda1be2f6aecebcb85a6ac96ae,35,Sam,Reed,Sam Reed,,(510) 555-8303,78701,Austin,TX,Bronze,2025-01-28,1900-01-01,9999-12-31,Y
+615b45ff2c7573b4b5c569e5a186be96,36,Ana,Ward,Ana Ward,ana.ward36@example.com,,78701,Austin,TX,Gold,2024-06-29,1900-01-01,9999-12-31,Y
+3c63e2372c026d14949bd4853f5cde64,37,Maya,Hughes,Maya Hughes,maya.hughes37@example.com,(856) 555-9363,33101,Miami,FL,Silver,2025-06-02,1900-01-01,9999-12-31,Y
+72716a04e78b9e707387b5c056d69470,38,Lily,Jones,Lily Jones,lily.jones38@example.com,(663) 555-9294,60601,Chicago,IL,Gold,2024-12-20,1900-01-01,9999-12-31,Y
+bde977b11181a3ba7de07cfb11db5c28,39,Liam,Haddad,Liam Haddad,liam.haddad39@example.com,(429) 555-7492,85001,Phoenix,AZ,Bronze,2024-11-30,1900-01-01,9999-12-31,Y
+19491f32fb17eb30eb6135bfc31f044a,40,Mia,Garcia,Mia Garcia,mia.garcia40@example.com,(308) 555-7945,60601,Chicago,IL,Gold,2023-10-29,1900-01-01,9999-12-31,Y
+05b2dbb543e58533aa959f67c2c623c0,41,Ryan,Jones,Ryan Jones,ryan.jones41@example.com,(395) 555-2496,80202,Denver,CO,Gold,2024-04-19,1900-01-01,9999-12-31,Y
+a666d6bb536d6d90015ab4706cad5644,42,Leo,Ward,Leo Ward,leo.ward42@example.com,(233) 555-4623,78704,Austin,TX,Bronze,2023-07-06,1900-01-01,9999-12-31,Y
+7cd856e11304b6172b38b84e4b63ccbd,43,Zoe,Vance,Zoe Vance,zoe.vance43@example.com,(565) 555-2749,94103,San Francisco,CA,Silver,2024-06-25,1900-01-01,9999-12-31,Y
+65491e351df610a05ed78b6db02273c5,44,Eli,Klein,Eli Klein,eli.klein44@example.com,(860) 555-8338,60601,Chicago,IL,Bronze,2024-11-19,1900-01-01,9999-12-31,Y
+d26ebc2670a664df87074afe18150b0d,45,Eli,Garcia,Eli Garcia,eli.garcia45@example.com,,80202,Denver,CO,Silver,2024-08-27,1900-01-01,9999-12-31,Y
+a6cd83f99750083a0047cc5b6f683588,46,Sam,Zhang,Sam Zhang,sam.zhang46@example.com,(277) 555-4138,97201,Portland,OR,Gold,2024-05-22,1900-01-01,9999-12-31,Y
+c4d9521c98af76113dabe7dac93a5639,47,Jack,Stone,Jack Stone,,,78704,Austin,TX,Silver,2025-05-09,1900-01-01,9999-12-31,Y
+1296be011369b97745c1cd055b9869d0,48,Ana,Patel,Ana Patel,ana.patel48@example.com,,60601,Chicago,IL,Bronze,2024-08-10,1900-01-01,9999-12-31,Y
+4e7a17aa41885ce0ce7b915a69359c1e,49,Owen,Adams,Owen Adams,owen.adams49@example.com,(800) 555-2484,97201,Portland,OR,Silver,2023-04-07,1900-01-01,9999-12-31,Y
+b119add4f4d676f0e8d65ecc473b6c7c,50,Sara,Ortiz,Sara Ortiz,,(862) 555-2107,33101,Miami,FL,Silver,2024-10-14,1900-01-01,9999-12-31,Y
+a6972ad1cd0e98912df1e06d4aff87a8,51,Zoe,Ortiz,Zoe Ortiz,zoe.ortiz51@example.com,(854) 555-9977,80202,Denver,CO,Gold,2023-01-31,1900-01-01,9999-12-31,Y
+57ce04a1c95b28c6a2a2b5464be932f8,52,Eli,Young,Eli Young,eli.young52@example.com,,60601,Chicago,IL,Bronze,2025-05-12,1900-01-01,9999-12-31,Y
+24f68d8a9f2086624f2d8cd8975b2cf3,53,Lily,Carter,Lily Carter,,(811) 555-9702,80202,Denver,CO,Gold,2025-01-11,1900-01-01,9999-12-31,Y
+71ea47f5ee52a331dc7424d08c56650e,54,Nora,Brooks,Nora Brooks,nora.brooks54@example.com,(335) 555-1256,33101,Miami,FL,Gold,2024-09-10,1900-01-01,9999-12-31,Y
+3e7ceafb3e24730d6a97d5778d424cd1,55,Leo,Zhang,Leo Zhang,leo.zhang55@example.com,(945) 555-1196,85001,Phoenix,AZ,Silver,2025-01-03,1900-01-01,9999-12-31,Y
+79c6f7796b88b2c940cbde6c952efd92,56,Ana,Carter,Ana Carter,ana.carter56@example.com,(652) 555-2419,02108,Boston,MA,Bronze,2024-01-03,1900-01-01,9999-12-31,Y
+0983c9819f2160100d91e72bf33d82b7,57,Noah,Ortiz,Noah Ortiz,noah.ortiz57@example.com,(229) 555-6536,98101,Seattle,WA,Bronze,2024-02-09,1900-01-01,9999-12-31,Y
+a2e379f66b906d3347bb4cb689475cde,58,Emma,Hughes,Emma Hughes,,(969) 555-9199,98101,Seattle,WA,Bronze,2024-06-09,1900-01-01,9999-12-31,Y
+b3a6af42e145b38c933af8a457c5e5b0,59,Sofia,Ito,Sofia Ito,sofia.ito59@example.com,,80202,Denver,CO,Bronze,2024-01-14,1900-01-01,9999-12-31,Y
+27b4b451738ce4b84338d0a12e23ffe3,60,Sean,Evans,Sean Evans,sean.evans60@example.com,,78701,Austin,TX,Bronze,2023-12-24,1900-01-01,9999-12-31,Y
+f507e666f7d64dce8e9d4e6c620924e0,61,Ryan,Ortiz,Ryan Ortiz,ryan.ortiz61@example.com,(750) 555-7619,60601,Chicago,IL,Silver,2025-05-24,1900-01-01,9999-12-31,Y
+21e5ad485eb3ef45887edabaf0162261,62,Kai,Rossi,Kai Rossi,kai.rossi62@example.com,(524) 555-2481,98101,Seattle,WA,Silver,2024-06-13,1900-01-01,9999-12-31,Y
+c49deafb7b484c9b6bc6fc4dda168edc,63,Sara,Patel,Sara Patel,sara.patel63@example.com,(852) 555-5584,98101,Seattle,WA,Gold,2024-05-11,1900-01-01,9999-12-31,Y
+77d874059e160080af876d37c1d1593e,64,Sean,Silva,Sean Silva,sean.silva64@example.com,,80202,Denver,CO,Silver,2023-02-16,1900-01-01,9999-12-31,Y
+d45260c80deb45bcb2099c1edd7a2640,65,Noah,Young,Noah Young,noah.young65@example.com,(612) 555-2416,97201,Portland,OR,Gold,2025-05-07,1900-01-01,9999-12-31,Y
+0227afa8fee98cb595ece0d630f43aea,66,Ava,Adams,Ava Adams,ava.adams66@example.com,(596) 555-4272,60601,Chicago,IL,Silver,2025-01-09,1900-01-01,9999-12-31,Y
+80bbc406fee0a053a064ba6d7a036af1,67,Liam,Zhang,Liam Zhang,liam.zhang67@example.com,(722) 555-5552,78704,Austin,TX,Silver,2024-10-16,1900-01-01,9999-12-31,Y
+82dec16d85abc690dabcc58bf14d1b15,68,Emma,Young,Emma Young,emma.young68@example.com,,33101,Miami,FL,Silver,2025-01-10,1900-01-01,9999-12-31,Y
+752d44510b2fed503796dbb08a21276a,69,Kai,Zhang,Kai Zhang,kai.zhang69@example.com,(428) 555-8623,02108,Boston,MA,Silver,2023-02-13,1900-01-01,9999-12-31,Y
+126aaa11fa6a15eaa5eeb4d385da10ff,70,Zoe,Zhang,Zoe Zhang,zoe.zhang70@example.com,(336) 555-3215,60601,Chicago,IL,Gold,2023-06-28,1900-01-01,9999-12-31,Y
+3e250009f4c692c4a477930c73c7e1cd,71,Ella,Ward,Ella Ward,ella.ward71@example.com,(918) 555-1012,02108,Boston,MA,Bronze,2024-01-09,1900-01-01,9999-12-31,Y
+b390be61f519cd87a31f329c8a71b396,72,Ella,Morris,Ella Morris,ella.morris72@example.com,(730) 555-8130,98101,Seattle,WA,Silver,2023-10-07,1900-01-01,9999-12-31,Y
+5631f0355e0a9bfce34a17130e5f4438,73,Sara,Reed,Sara Reed,sara.reed73@example.com,(289) 555-9057,60601,Chicago,IL,Bronze,2023-12-11,1900-01-01,9999-12-31,Y
+89515f0c2c47b3fce5d4c722f1e88fb3,74,Nora,Diaz,Nora Diaz,nora.diaz74@example.com,(451) 555-5286,02108,Boston,MA,Gold,2025-03-23,1900-01-01,9999-12-31,Y
+726c1fd0a1992a9a6b733c341a2b74bc,75,Emma,Carter,Emma Carter,emma.carter75@example.com,(636) 555-6145,80202,Denver,CO,Silver,2023-07-13,1900-01-01,9999-12-31,Y
+052ed7c4d6821c4ec81208d785e02720,76,Lily,Garcia,Lily Garcia,lily.garcia76@example.com,(294) 555-4023,80202,Denver,CO,Silver,2023-09-21,1900-01-01,9999-12-31,Y
+4f9407372f5b5b80e8d7ec8c0d4ee68c,77,Cole,Jones,Cole Jones,cole.jones77@example.com,,98101,Seattle,WA,Gold,2024-06-19,1900-01-01,9999-12-31,Y
+f83dcbff4595cbc9918feddb6616f8c4,78,Sofia,Patel,Sofia Patel,sofia.patel78@example.com,(838) 555-2900,94103,San Francisco,CA,Silver,2023-04-23,1900-01-01,9999-12-31,Y
+d86a862e567fd5950f2b3bc06cf0f1c3,79,Liam,Nguyen,Liam Nguyen,,,85001,Phoenix,AZ,Bronze,2024-03-03,1900-01-01,9999-12-31,Y
+6910521ab5b87829b1759a79c14c0e6e,80,Ella,Kim,Ella Kim,ella.kim80@example.com,(723) 555-8732,98101,Seattle,WA,Gold,2023-09-07,1900-01-01,9999-12-31,Y
+af3b8dd71e3fda0f750c17988d34b8aa,81,Sam,Vance,Sam Vance,sam.vance81@example.com,(972) 555-6771,97201,Portland,OR,Bronze,2024-04-22,1900-01-01,9999-12-31,Y
+8b9ef096de327919966c1e1878de1e3f,82,Liam,Garcia,Liam Garcia,liam.garcia82@example.com,(724) 555-3570,78701,Austin,TX,Silver,2024-04-04,1900-01-01,9999-12-31,Y
+06dcb28bc91500f76b6b5a44d35d1b8e,83,Ivy,Kim,Ivy Kim,ivy.kim83@example.com,(253) 555-1429,60601,Chicago,IL,Gold,2025-05-20,1900-01-01,9999-12-31,Y
+199d625cb63acb81104d6aba868d0ba9,84,Liam,Reed,Liam Reed,,(939) 555-6526,80202,Denver,CO,Gold,2023-11-03,1900-01-01,9999-12-31,Y
+b527d1b1c30a173e64a1704d54691634,85,Maya,Hughes,Maya Hughes,,,98101,Seattle,WA,Bronze,2025-05-02,1900-01-01,9999-12-31,Y
+b95be4577eeab1118748af0371033373,86,Ava,Nguyen,Ava Nguyen,,(377) 555-6281,33101,Miami,FL,Bronze,2023-11-27,1900-01-01,9999-12-31,Y
+293f06e958b3a6827fa30344bfbe6188,87,Mia,Hughes,Mia Hughes,mia.hughes87@example.com,(386) 555-9732,97201,Portland,OR,Bronze,2025-03-26,1900-01-01,9999-12-31,Y
+ca48fe5446589c3efa8403f50f9d0f0c,88,Kai,Ortiz,Kai Ortiz,kai.ortiz88@example.com,,85001,Phoenix,AZ,Gold,2023-11-29,1900-01-01,9999-12-31,Y
+5fbd9b88aa5ab54f511d211543deac4d,89,Ella,Garcia,Ella Garcia,ella.garcia89@example.com,(536) 555-5295,94103,San Francisco,CA,Gold,2024-09-23,1900-01-01,9999-12-31,Y
+b659180b47f38a84186dc62eae9a9bb4,90,Sofia,Silva,Sofia Silva,sofia.silva90@example.com,(858) 555-5375,80202,Denver,CO,Silver,2024-02-15,1900-01-01,9999-12-31,Y
+eae230af7dac335403b8be67c60cc4fe,91,Owen,Patel,Owen Patel,owen.patel91@example.com,,94103,San Francisco,CA,Silver,2025-03-27,1900-01-01,9999-12-31,Y
+ed38269782f62e7213f496c25aa97508,92,Ivy,Vance,Ivy Vance,ivy.vance92@example.com,(549) 555-1278,78701,Austin,TX,Silver,2024-08-30,1900-01-01,9999-12-31,Y
+7d77dc285b657b702b25d0a6e5fe7241,93,Ivy,Diaz,Ivy Diaz,ivy.diaz93@example.com,(840) 555-1241,98101,Seattle,WA,Silver,2024-06-09,1900-01-01,9999-12-31,Y
+d78b030b40a58451204acb37a88af4b3,94,Mia,Nolan,Mia Nolan,mia.nolan94@example.com,(682) 555-2526,60601,Chicago,IL,Bronze,2023-02-17,1900-01-01,9999-12-31,Y
+990c6381feeb90b84f87340e7db39770,95,Sofia,Nguyen,Sofia Nguyen,sofia.nguyen95@example.com,(841) 555-1598,80202,Denver,CO,Gold,2023-04-25,1900-01-01,9999-12-31,Y
+578b7eba7f9ad62956b7d6b4036892ec,96,Maya,Ortiz,Maya Ortiz,maya.ortiz96@example.com,(961) 555-4143,97201,Portland,OR,Bronze,2023-07-15,1900-01-01,9999-12-31,Y
+615c11cf3453e9bbfff06cfc2c72a6ef,97,Ivy,Kim,Ivy Kim,ivy.kim97@example.com,(317) 555-9163,33101,Miami,FL,Silver,2023-12-23,1900-01-01,9999-12-31,Y
+b2f4230cc693558293c069e65b95c72b,98,Owen,Diaz,Owen Diaz,,(810) 555-6324,78704,Austin,TX,Bronze,2024-07-20,1900-01-01,9999-12-31,Y
+14b71579ef022302d57e680fd7bad32b,99,Cole,Garcia,Cole Garcia,cole.garcia99@example.com,(649) 555-2435,78701,Austin,TX,Silver,2023-02-25,1900-01-01,9999-12-31,Y
+b79435c4682d713afb5b0e6b9b7900f6,100,Noah,Reed,Noah Reed,noah.reed100@example.com,(818) 555-1892,80202,Denver,CO,Bronze,2023-11-05,1900-01-01,9999-12-31,Y
+f9ff72da0fea7b6833cceac99fccbeb3,101,Noah,Kim,Noah Kim,noah.kim101@example.com,(230) 555-9889,78701,Austin,TX,Bronze,2023-06-09,1900-01-01,9999-12-31,Y
+648b5e609fe80d056842337738797d92,102,Ryan,Vance,Ryan Vance,ryan.vance102@example.com,(216) 555-8151,78701,Austin,TX,Bronze,2024-09-20,1900-01-01,9999-12-31,Y
+3bcb43a5b5a9824911a9352442bdd497,103,Ryan,Santos,Ryan Santos,ryan.santos103@example.com,(201) 555-7320,85001,Phoenix,AZ,Gold,2024-02-28,1900-01-01,9999-12-31,Y
+c7abc1a6873cf55acbbe687d4d0455c1,104,Leo,Carter,Leo Carter,leo.carter104@example.com,(961) 555-3327,02108,Boston,MA,Silver,2024-09-03,1900-01-01,9999-12-31,Y
+10425deff59ae01705c6045d673a65b0,105,Maya,Evans,Maya Evans,maya.evans105@example.com,(301) 555-6980,98101,Seattle,WA,Silver,2024-11-04,1900-01-01,9999-12-31,Y
+ebf6a4740a75c36403325a7ad1272ac3,106,Max,Quinn,Max Quinn,max.quinn106@example.com,(310) 555-9130,98101,Seattle,WA,Silver,2024-07-05,1900-01-01,9999-12-31,Y
+e46cabea0a2825d2e7aa7e87844c89b9,107,Cole,Patel,Cole Patel,cole.patel107@example.com,(207) 555-4222,98101,Seattle,WA,Silver,2023-11-24,1900-01-01,9999-12-31,Y
+fd0c9d5890552d58f179452135ebe73d,108,Kai,Zhang,Kai Zhang,kai.zhang108@example.com,(434) 555-4713,94103,San Francisco,CA,Gold,2023-08-24,1900-01-01,9999-12-31,Y
+182307d98d40ba25f67d127fa87820c8,109,Sofia,Torres,Sofia Torres,,(713) 555-3707,78704,Austin,TX,Silver,2024-08-18,1900-01-01,9999-12-31,Y
+46cc33061ddf75f86ee68a34bf07d599,110,Ivy,Young,Ivy Young,ivy.young110@example.com,(355) 555-7410,78701,Austin,TX,Silver,2024-10-22,1900-01-01,9999-12-31,Y
+fae53225223167a70cefbc6c8e4d4112,111,Emma,Morris,Emma Morris,emma.morris111@example.com,(272) 555-1680,85001,Phoenix,AZ,Gold,2024-12-17,1900-01-01,9999-12-31,Y
+12e251aa10f23c58bcd095982cb2f486,112,Ava,Hughes,Ava Hughes,,(326) 555-4549,94103,San Francisco,CA,Bronze,2023-05-20,1900-01-01,9999-12-31,Y
+05d1e2d6e108029751e41b509b7db5d1,113,Sofia,Nolan,Sofia Nolan,sofia.nolan113@example.com,(597) 555-7340,98101,Seattle,WA,Bronze,2024-09-08,1900-01-01,9999-12-31,Y
+d343b73368852ed34c7f6356cdabd600,114,Sofia,Klein,Sofia Klein,sofia.klein114@example.com,,78704,Austin,TX,Gold,2023-02-12,1900-01-01,9999-12-31,Y
+e341ce7e5d685739e08dc89575de3d4b,115,Owen,Ortiz,Owen Ortiz,owen.ortiz115@example.com,(374) 555-7433,78701,Austin,TX,Bronze,2024-10-23,1900-01-01,9999-12-31,Y
+0a712be432d4a06652861c977be4efaf,116,Maya,Reed,Maya Reed,maya.reed116@example.com,(284) 555-3110,85001,Phoenix,AZ,Bronze,2024-10-04,1900-01-01,9999-12-31,Y
+10d548baab24c727fc33def031b75aac,117,Emma,Patel,Emma Patel,emma.patel117@example.com,(535) 555-5723,78701,Austin,TX,Bronze,2024-02-25,1900-01-01,9999-12-31,Y
+578f9749b6660bcc2f0de1bcd260d060,118,Emma,Lopez,Emma Lopez,emma.lopez118@example.com,(471) 555-4983,60601,Chicago,IL,Gold,2024-07-31,1900-01-01,9999-12-31,Y
+7aa4a5e15a0120db6d1daa8d5ab72274,119,Jack,Santos,Jack Santos,jack.santos119@example.com,,97201,Portland,OR,Silver,2023-08-14,1900-01-01,9999-12-31,Y
+1d05f7b767dd71111b6b524116a96278,120,Ella,Morris,Ella Morris,ella.morris120@example.com,(693) 555-3029,94103,San Francisco,CA,Bronze,2023-04-28,1900-01-01,9999-12-31,Y
+d9697f7be1f894a561aa82eb6b094f36,121,Ava,Carter,Ava Carter,ava.carter121@example.com,,78701,Austin,TX,Gold,2024-08-23,1900-01-01,9999-12-31,Y
+8c4c690ebb9a0e0e9c29ccae21f3c8e3,122,Sam,Klein,Sam Klein,sam.klein122@example.com,(205) 555-2128,85001,Phoenix,AZ,Gold,2025-02-02,1900-01-01,9999-12-31,Y
+3951796bdc4ebf2859aaa29ab6d448b2,123,Mia,Silva,Mia Silva,mia.silva123@example.com,,98101,Seattle,WA,Gold,2023-12-04,1900-01-01,9999-12-31,Y
+5094ee379f8f36ca086237ae994330d9,124,Maya,Garcia,Maya Garcia,maya.garcia124@example.com,(698) 555-3621,33101,Miami,FL,Bronze,2023-12-24,1900-01-01,9999-12-31,Y
+adeda5af68fb7116b0678791593b4ad1,125,Ava,Jones,Ava Jones,ava.jones125@example.com,,78701,Austin,TX,Bronze,2024-03-14,1900-01-01,9999-12-31,Y
+5bde1d922423e1c6d7f57e72e2515b42,126,Sofia,Klein,Sofia Klein,sofia.klein126@example.com,(361) 555-4847,60601,Chicago,IL,Gold,2024-08-06,1900-01-01,9999-12-31,Y
+f1b4a65f5ea2465febff493aa69d21c6,127,Ava,Morris,Ava Morris,ava.morris127@example.com,(827) 555-3115,85001,Phoenix,AZ,Gold,2024-12-14,1900-01-01,9999-12-31,Y
+5ffdf3729dab95414a717f00e4cf52a3,128,Leo,Kim,Leo Kim,leo.kim128@example.com,(465) 555-5076,02108,Boston,MA,Gold,2024-06-29,1900-01-01,9999-12-31,Y
+f1c921e01bd6d36118a10c0009335909,129,Max,Rossi,Max Rossi,max.rossi129@example.com,,80202,Denver,CO,Silver,2025-04-11,1900-01-01,9999-12-31,Y
+dbdda2968bad51d689df3012611f1b4b,130,Owen,Jones,Owen Jones,owen.jones130@example.com,(552) 555-1875,85001,Phoenix,AZ,Silver,2023-06-22,1900-01-01,9999-12-31,Y
+412ff2e3f55c16823dc50e8f387cf483,131,Kai,Quinn,Kai Quinn,kai.quinn131@example.com,(382) 555-1652,97201,Portland,OR,Gold,2023-10-21,1900-01-01,9999-12-31,Y
+75772a045c7f766f4716df8c822e936c,132,Jack,Reed,Jack Reed,jack.reed132@example.com,,33101,Miami,FL,Silver,2024-06-19,1900-01-01,9999-12-31,Y
+561ac8532dce7c2568bb64419b59506a,133,Owen,Morris,Owen Morris,owen.morris133@example.com,(338) 555-3092,94103,San Francisco,CA,Gold,2023-05-25,1900-01-01,9999-12-31,Y
+2efa3f09e0f82b3efb1d1fc09090952e,134,Cole,Diaz,Cole Diaz,cole.diaz134@example.com,(307) 555-3018,98101,Seattle,WA,Bronze,2023-03-17,1900-01-01,9999-12-31,Y
+43984e106cbd62c0f384acc37192c18c,135,Maya,Stone,Maya Stone,maya.stone135@example.com,(970) 555-5581,98101,Seattle,WA,Gold,2024-11-25,1900-01-01,9999-12-31,Y
+ddada15ae95b0eb9b975af0f19a885e3,136,Emma,Garcia,Emma Garcia,emma.garcia136@example.com,(726) 555-3137,98101,Seattle,WA,Silver,2025-03-20,1900-01-01,9999-12-31,Y
+b8468fd81f87d4b71d2520a7ff852623,137,Maya,Reed,Maya Reed,maya.reed137@example.com,(317) 555-5087,33101,Miami,FL,Gold,2023-06-21,1900-01-01,9999-12-31,Y
+8955c9feaba60bb19b1996f913fa4942,138,Emma,Vance,Emma Vance,emma.vance138@example.com,(857) 555-1849,98101,Seattle,WA,Silver,2025-03-31,1900-01-01,9999-12-31,Y
+c40ebc280dcf894915ee9abbe074e71c,139,Owen,Silva,Owen Silva,owen.silva139@example.com,(262) 555-9371,33101,Miami,FL,Gold,2024-09-08,1900-01-01,9999-12-31,Y
+d00e84c0967ab47ffd48c8098ba03fb0,140,Sara,Kim,Sara Kim,sara.kim140@example.com,(443) 555-9094,33101,Miami,FL,Gold,2025-05-09,1900-01-01,9999-12-31,Y
+7beae78051c19efba2851189fd3681ec,141,Sean,Evans,Sean Evans,sean.evans141@example.com,(629) 555-5857,94103,San Francisco,CA,Bronze,2024-12-02,1900-01-01,9999-12-31,Y
+b47150e289f47ee71052584618565788,142,Cole,Torres,Cole Torres,cole.torres142@example.com,(555) 555-9432,94103,San Francisco,CA,Gold,2025-05-06,1900-01-01,9999-12-31,Y
+c86d3f3486027be8ab7aaa59c1f168ae,143,Sofia,Garcia,Sofia Garcia,,,78704,Austin,TX,Silver,2023-12-06,1900-01-01,9999-12-31,Y
+c9111cb316e4e4636971dae4d6d66cd3,144,Ivy,Morris,Ivy Morris,ivy.morris144@example.com,(412) 555-1367,60601,Chicago,IL,Bronze,2023-08-26,1900-01-01,9999-12-31,Y
+5cda78c49f5d7c74f9c01471d4cdecf7,145,Ana,Nolan,Ana Nolan,ana.nolan145@example.com,(812) 555-4107,02108,Boston,MA,Silver,2023-02-06,1900-01-01,9999-12-31,Y
+75d837ef47f39e669ef0226c714c279f,146,Jack,Brooks,Jack Brooks,jack.brooks146@example.com,(942) 555-3335,78704,Austin,TX,Gold,2023-10-15,1900-01-01,9999-12-31,Y
+a7fd059136bcf83b8c230360fd2deb51,147,Eli,Evans,Eli Evans,eli.evans147@example.com,(315) 555-9169,97201,Portland,OR,Bronze,2024-08-16,1900-01-01,9999-12-31,Y
+e5a4372d9a29af6f7c3b6ba105a6c596,148,Maya,Reed,Maya Reed,maya.reed148@example.com,(787) 555-6826,94103,San Francisco,CA,Bronze,2025-03-02,1900-01-01,9999-12-31,Y
+23ee53c5c1dfce17c77c025c2e946098,149,Lily,Quinn,Lily Quinn,lily.quinn149@example.com,(563) 555-9708,33101,Miami,FL,Gold,2024-10-20,1900-01-01,9999-12-31,Y
+49608acfe65b97c59934f1244179ed86,150,Sara,Vance,Sara Vance,sara.vance150@example.com,,98101,Seattle,WA,Silver,2023-09-21,1900-01-01,9999-12-31,Y
+ed6ac89850708ba245956b8e053d4a16,151,Cole,Silva,Cole Silva,cole.silva151@example.com,(808) 555-4067,02108,Boston,MA,Gold,2023-10-18,1900-01-01,9999-12-31,Y
+2c685cca7bef596247e7142102dbe2d9,152,Zoe,Rossi,Zoe Rossi,zoe.rossi152@example.com,(398) 555-6967,02108,Boston,MA,Bronze,2024-10-22,1900-01-01,9999-12-31,Y
+90c1a7f2fff3b14a92ee723ed482b265,153,Leo,Carter,Leo Carter,leo.carter153@example.com,(219) 555-3844,94103,San Francisco,CA,Silver,2024-10-24,1900-01-01,9999-12-31,Y
+18de714304327c5f263355606802ee33,154,Eli,Reed,Eli Reed,eli.reed154@example.com,,02108,Boston,MA,Bronze,2024-02-14,1900-01-01,9999-12-31,Y
+6a338814bbb1a3009d863c33d781ac71,155,Sara,Morris,Sara Morris,sara.morris155@example.com,(759) 555-5911,97201,Portland,OR,Gold,2023-11-24,1900-01-01,9999-12-31,Y
+75fabcaa4e53636b4d73c1d990c9ef05,156,Mia,Ito,Mia Ito,mia.ito156@example.com,,85001,Phoenix,AZ,Silver,2023-07-23,1900-01-01,9999-12-31,Y
+955eb1f4ab8dbe253742bea331b7d1f3,157,Ava,Vance,Ava Vance,ava.vance157@example.com,,78701,Austin,TX,Bronze,2024-08-16,1900-01-01,9999-12-31,Y
+0c50d8cd52cf9672b35c3f7ee661a272,158,Nora,Morris,Nora Morris,nora.morris158@example.com,(368) 555-7928,94103,San Francisco,CA,Silver,2024-10-30,1900-01-01,9999-12-31,Y
+36b4e9571accc0f2c75583e683ff88db,159,Mia,Lopez,Mia Lopez,mia.lopez159@example.com,(216) 555-2149,33101,Miami,FL,Gold,2025-01-22,1900-01-01,9999-12-31,Y
+db4a0ba65c97517799542bdb6c78b822,160,Leo,Lopez,Leo Lopez,leo.lopez160@example.com,,85001,Phoenix,AZ,Bronze,2025-05-16,1900-01-01,9999-12-31,Y
+535d6a156ae425db2e866c2dc6978390,161,Nora,Lopez,Nora Lopez,nora.lopez161@example.com,,97201,Portland,OR,Silver,2023-07-14,1900-01-01,9999-12-31,Y
+b8a4fbafd9ddcfa90daf7ac2dcf0a84c,162,Eli,Klein,Eli Klein,eli.klein162@example.com,(204) 555-5979,98101,Seattle,WA,Silver,2024-03-30,1900-01-01,9999-12-31,Y
+c43c775c28fc5cc27dc639ce076a300f,163,Owen,Reed,Owen Reed,owen.reed163@example.com,,78701,Austin,TX,Silver,2024-03-30,1900-01-01,9999-12-31,Y
+9b04d64247c69fa409da9207d87f490c,164,Ana,Rossi,Ana Rossi,ana.rossi164@example.com,(640) 555-1197,60601,Chicago,IL,Silver,2023-06-08,1900-01-01,9999-12-31,Y
+17149db068d800d68c36bac2c19b4be6,165,Ava,Vance,Ava Vance,ava.vance165@example.com,,97201,Portland,OR,Gold,2023-03-01,1900-01-01,9999-12-31,Y
+3636322a149f9a0df9aaf74aaad9acb8,166,Jack,Lopez,Jack Lopez,jack.lopez166@example.com,(399) 555-8373,97201,Portland,OR,Gold,2025-03-16,1900-01-01,9999-12-31,Y
+507e75dc44b56150eecc9a2d67e88178,167,Cole,Patel,Cole Patel,cole.patel167@example.com,(600) 555-1634,80202,Denver,CO,Silver,2023-07-13,1900-01-01,9999-12-31,Y
+eabbafbee47c060f8e6165040216a33b,168,Sean,Haddad,Sean Haddad,sean.haddad168@example.com,,85001,Phoenix,AZ,Gold,2023-04-14,1900-01-01,9999-12-31,Y
+bf540db346643fb5b2d5c7a8e243e6fb,169,Sofia,Ortiz,Sofia Ortiz,sofia.ortiz169@example.com,(557) 555-5286,60601,Chicago,IL,Gold,2025-01-28,1900-01-01,9999-12-31,Y
+af637d6865f73408d2b6fc9c00d3fac6,170,Kai,Reed,Kai Reed,kai.reed170@example.com,(737) 555-1008,02108,Boston,MA,Bronze,2024-05-05,1900-01-01,9999-12-31,Y
+f2a22c784dc9b1d51f0d79a114b7de2c,171,Cole,Stone,Cole Stone,cole.stone171@example.com,(905) 555-4349,94103,San Francisco,CA,Bronze,2024-12-19,1900-01-01,9999-12-31,Y
+d791100b825bbddfbf71652103775880,172,Sofia,Kim,Sofia Kim,sofia.kim172@example.com,(213) 555-3081,78701,Austin,TX,Silver,2025-04-01,1900-01-01,9999-12-31,Y
+1a1cd1cb4cedb1eda78999730034bade,173,Mia,Quinn,Mia Quinn,mia.quinn173@example.com,(645) 555-6352,98101,Seattle,WA,Silver,2023-12-16,1900-01-01,9999-12-31,Y
+d636f1c60eee44934ef6530f884cbb10,174,Eli,Evans,Eli Evans,eli.evans174@example.com,(833) 555-5540,94103,San Francisco,CA,Silver,2024-08-23,1900-01-01,9999-12-31,Y
+b72228cb4a61831d6b18cd0cdb852027,175,Sean,Young,Sean Young,sean.young175@example.com,(209) 555-6441,98101,Seattle,WA,Bronze,2023-08-18,1900-01-01,9999-12-31,Y
+fdd372f42bd7779f3b201917a216d01d,176,Ivy,Haddad,Ivy Haddad,,(213) 555-7966,60601,Chicago,IL,Bronze,2025-03-26,1900-01-01,9999-12-31,Y
+979c2df1203f258403291736f2466bf8,177,Leo,Silva,Leo Silva,leo.silva177@example.com,,78704,Austin,TX,Bronze,2025-03-13,1900-01-01,9999-12-31,Y
+e59017f6e35e7639992d5d8ab7fc35fd,178,Mia,Garcia,Mia Garcia,,(760) 555-1925,78701,Austin,TX,Silver,2025-04-07,1900-01-01,9999-12-31,Y
+1a4aa504f4e5cdc94f1eff1f0a7ca51b,179,Owen,Santos,Owen Santos,owen.santos179@example.com,(357) 555-9445,85001,Phoenix,AZ,Silver,2023-01-14,1900-01-01,9999-12-31,Y
+5ceb95ee58ceccf1a1c0d7b9943e618f,180,Mia,Nguyen,Mia Nguyen,mia.nguyen180@example.com,(208) 555-3342,80202,Denver,CO,Bronze,2024-12-11,1900-01-01,9999-12-31,Y
+8784e2ef708718226cd0e5b11590b75c,181,Ella,Ortiz,Ella Ortiz,ella.ortiz181@example.com,(463) 555-7638,33101,Miami,FL,Bronze,2024-10-07,1900-01-01,9999-12-31,Y
+b5fddc283be2147d2f0babcbff5ea628,182,Sofia,Nguyen,Sofia Nguyen,sofia.nguyen182@example.com,,98101,Seattle,WA,Gold,2023-12-13,1900-01-01,9999-12-31,Y
+46607b5bdfde09beb932225044681d2d,183,Lily,Foster,Lily Foster,lily.foster183@example.com,(911) 555-8673,02108,Boston,MA,Gold,2024-07-18,1900-01-01,9999-12-31,Y
+c2dade3ba3cb0195c5f976e74c1f8f7d,184,Ivy,Nolan,Ivy Nolan,ivy.nolan184@example.com,(492) 555-9843,97201,Portland,OR,Silver,2024-03-12,1900-01-01,9999-12-31,Y
+cbb87a8be7d601d5ea0790e7b15a5fec,185,Ivy,Lopez,Ivy Lopez,ivy.lopez185@example.com,(361) 555-6928,85001,Phoenix,AZ,Gold,2024-12-29,1900-01-01,9999-12-31,Y
+1bd620eb558032243d27049fd78b9730,186,Leo,Patel,Leo Patel,,(892) 555-1593,97201,Portland,OR,Silver,2024-08-09,1900-01-01,9999-12-31,Y
+973f882708d6c66af386e18f7a8bd271,187,Mia,Lopez,Mia Lopez,mia.lopez187@example.com,,02108,Boston,MA,Gold,2024-01-19,1900-01-01,9999-12-31,Y
+63d6e597eb404991c9f072f85d57082e,188,Zoe,Lopez,Zoe Lopez,,(366) 555-6545,85001,Phoenix,AZ,Silver,2024-07-08,1900-01-01,9999-12-31,Y
+49304fb6b43b669af1e7d00122f9331b,189,Maya,Vance,Maya Vance,maya.vance189@example.com,(371) 555-6068,97201,Portland,OR,Gold,2024-12-17,1900-01-01,9999-12-31,Y
+e3f50e5d94f70ba49e4d9b507be2536a,190,Leo,Morris,Leo Morris,leo.morris190@example.com,(242) 555-6068,60601,Chicago,IL,Bronze,2023-11-16,1900-01-01,9999-12-31,Y
+1396ea8d71bb686bd9b4904a3448c788,191,Sean,Lopez,Sean Lopez,sean.lopez191@example.com,(501) 555-8538,78704,Austin,TX,Gold,2023-06-09,1900-01-01,9999-12-31,Y
+74550060006a0733c3ecc06e069a5d24,192,Nora,Patel,Nora Patel,nora.patel192@example.com,(581) 555-7998,94103,San Francisco,CA,Bronze,2023-01-09,1900-01-01,9999-12-31,Y
+78f23e43c1cec99e8943a000adcc0b9e,193,Sean,Lopez,Sean Lopez,sean.lopez193@example.com,(882) 555-4834,78704,Austin,TX,Silver,2023-09-07,1900-01-01,9999-12-31,Y
+58abac71ca56e0940582b9f858968f44,194,Ana,Stone,Ana Stone,ana.stone194@example.com,(904) 555-4606,94103,San Francisco,CA,Silver,2023-02-25,1900-01-01,9999-12-31,Y
+eb99aad8d8b5adb5d63c34ce61e5092f,195,Maya,Brooks,Maya Brooks,maya.brooks195@example.com,(353) 555-5972,97201,Portland,OR,Silver,2024-01-16,1900-01-01,9999-12-31,Y
+ad8ca44bee31f6b0695dc6f4c44f5745,196,Lily,Evans,Lily Evans,lily.evans196@example.com,(666) 555-8346,78701,Austin,TX,Silver,2023-07-20,1900-01-01,9999-12-31,Y
+b89ee99c817a8cfb56f4cef98c8b86d3,197,Lily,Morris,Lily Morris,lily.morris197@example.com,(215) 555-3722,78701,Austin,TX,Bronze,2024-10-27,1900-01-01,9999-12-31,Y
+c55607ea62b951daa53169ea8d9a86bd,198,Max,Diaz,Max Diaz,max.diaz198@example.com,(511) 555-1955,60601,Chicago,IL,Silver,2025-01-20,1900-01-01,9999-12-31,Y
+5256c54a91be4a6bc61a9d8e8fadf3c3,199,Lily,Lopez,Lily Lopez,lily.lopez199@example.com,,60601,Chicago,IL,Silver,2024-11-14,1900-01-01,9999-12-31,Y
+33b10b4a639f188b4692cbd68705907e,200,Zoe,Foster,Zoe Foster,zoe.foster200@example.com,(314) 555-5790,98101,Seattle,WA,Silver,2023-05-30,1900-01-01,9999-12-31,Y

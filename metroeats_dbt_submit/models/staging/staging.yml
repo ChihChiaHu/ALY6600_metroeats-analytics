@@ -1,0 +1,51 @@
+version: 2
+
+sources:
+  - name: raw
+    description: MetroEats CSV export, read directly from the data folder.
+    config:
+      # all_varchar keeps zip 02108 as text. Types are cast in staging.
+      external_location: "read_csv('data/{name}.csv', header=true, all_varchar=true)"
+    tables:
+      - name: orders
+      - name: customers
+        config:
+          external_location: "read_csv('data/{{ var('customers_file', 'customers') }}.csv', header=true, all_varchar=true)"
+      - name: restaurants
+      - name: menu_items
+      - name: drivers
+
+models:
+  - name: stg_orders
+    description: One row per order line, cleaned and typed.
+    columns:
+      - name: order_status
+        description: >
+          accepted_values: the raw export has 5 spellings of 2 statuses
+          (Milestone 1, Observation 3). Every revenue query filters on
+          'Delivered', and DuckDB is case-sensitive, unlike MySQL. A spelling
+          that slips past the cleaning step would drop those lines from
+          revenue with no error. On the raw data only 23.75% of lines are
+          spelled exactly 'Delivered'.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Delivered', 'Cancelled']
+  - name: stg_customers
+    description: One row per customer.
+    columns:
+      - name: loyalty_tier
+        description: >
+          accepted_values: loyalty_tier drives the Type 2 history. A new
+          spelling such as 'GOLD' would look like a tier change, so the
+          snapshot would open a false new version for that customer.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Bronze', 'Silver', 'Gold']
+  - name: stg_restaurants
+    description: One row per restaurant, with the casing of rows 41 and 42 fixed.
+  - name: stg_menu_items
+    description: One row per menu item.
+  - name: stg_drivers
+    description: One row per driver.

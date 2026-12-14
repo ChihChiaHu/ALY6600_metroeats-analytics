@@ -1,0 +1,151 @@
+item_key,item_id,item_name,item_category,item_type,list_price,price_band
+c4ca4238a0b923820dcc509a6f75849b,1,Item 1,Dessert,Food,11.51,8 to 15.99
+c81e728d9d4c2f636f067f89cc14862c,2,Item 2,Drink,Beverage,7.88,Under 8
+eccbc87e4b5ce2fe28308fd9f2a7baf3,3,Item 3,Appetizer,Food,14.92,8 to 15.99
+a87ff679a2f3e71d9181a67b7542122c,4,Item 4,Entree,Food,18.39,16 and over
+e4da3b7fbbce2345d7772b0674a318d5,5,Item 5,Appetizer,Food,12.96,8 to 15.99
+1679091c5a880faf6fb5e6087eb1b2dc,6,Item 6,Entree,Food,11.24,8 to 15.99
+8f14e45fceea167a5a36dedd4bea2543,7,Item 7,Entree,Food,14.46,8 to 15.99
+c9f0f895fb98ab9159f51fd0297e236d,8,Item 8,Dessert,Food,23.79,16 and over
+45c48cce2e2d7fbdea1afc51c7c6ad26,9,Item 9,Dessert,Food,17.01,16 and over
+d3d9446802a44259755d38e6d163e820,10,Item 10,Drink,Beverage,18.42,16 and over
+6512bd43d9caa6e02c990b0a82652dca,11,Item 11,Drink,Beverage,5.14,Under 8
+c20ad4d76fe97759aa27a0c99bff6710,12,Item 12,Appetizer,Food,11.72,8 to 15.99
+c51ce410c124a10e0db5e4b97fc2af39,13,Item 13,Appetizer,Food,23.06,16 and over
+aab3238922bcc25a6f606eb525ffdc56,14,Item 14,Appetizer,Food,19.32,16 and over
+9bf31c7ff062936a96d3c8bd1f8f2ff3,15,Item 15,Appetizer,Food,20.98,16 and over
+c74d97b01eae257e44aa9d5bade97baf,16,Item 16,Drink,Beverage,14.55,8 to 15.99
+70efdf2ec9b086079795c442636b55fb,17,Item 17,Entree,Food,20.87,16 and over
+6f4922f45568161a8cdf4ad2299f6d23,18,Item 18,Drink,Beverage,23.92,16 and over
+1f0e3dad99908345f7439f8ffabdffc4,19,Item 19,Drink,Beverage,8.86,8 to 15.99
+98f13708210194c475687be6106a3b84,20,Item 20,Dessert,Food,17.87,16 and over
+3c59dc048e8850243be8079a5c74d079,21,Item 21,Dessert,Food,5.83,Under 8
+b6d767d2f8ed5d21a44b0e5886680cb9,22,Item 22,Dessert,Food,20.78,16 and over
+37693cfc748049e45d87b8c7d8b9aacd,23,Item 23,Side,Food,7.41,Under 8
+1ff1de774005f8da13f42943881c655f,24,Item 24,Side,Food,7.10,Under 8
+8e296a067a37563370ded05f5a3bf3ec,25,Item 25,Drink,Beverage,22.87,16 and over
+4e732ced3463d06de0ca9a15b6153677,26,Item 26,Dessert,Food,6.37,Under 8
+02e74f10e0327ad868d138f2b4fdd6f0,27,Item 27,Entree,Food,8.17,8 to 15.99
+33e75ff09dd601bbe69f351039152189,28,Item 28,Side,Food,15.21,8 to 15.99
+6ea9ab1baa0efb9e19094440c317e21b,29,Item 29,Appetizer,Food,8.74,8 to 15.99
+34173cb38f07f89ddbebc2ac9128303f,30,Item 30,Drink,Beverage,19.16,16 and over
+c16a5320fa475530d9583c34fd356ef5,31,Item 31,Drink,Beverage,14.65,8 to 15.99
+6364d3f0f495b6ab9dcf8d3b5c6e0b01,32,Item 32,Entree,Food,8.98,8 to 15.99
+182be0c5cdcd5072bb1864cdee4d3d6e,33,Item 33,Entree,Food,8.72,8 to 15.99
+e369853df766fa44e1ed0ff613f563bd,34,Item 34,Appetizer,Food,4.71,Under 8
+1c383cd30b7c298ab50293adfecb7b18,35,Item 35,Drink,Beverage,4.54,Under 8
+19ca14e7ea6328a42e0eb13d585e4c22,36,Item 36,Appetizer,Food,3.57,Under 8
+a5bfc9e07964f8dddeb95fc584cd965d,37,Item 37,Dessert,Food,22.09,16 and over
+a5771bce93e200c36f7cd9dfd0e5deaa,38,Item 38,Entree,Food,17.11,16 and over
+d67d8ab4f4c10bf22aa353e27879133c,39,Item 39,Dessert,Food,10.60,8 to 15.99
+d645920e395fedad7bbbed0eca3fe2e0,40,Item 40,Dessert,Food,7.86,Under 8
+3416a75f4cea9109507cacd8e2f2aefc,41,Item 41,Dessert,Food,3.67,Under 8
+a1d0c6e83f027327d8461063f4ac58a6,42,Item 42,Dessert,Food,4.86,Under 8
+17e62166fc8586dfa4d1bc0e1742c08b,43,Item 43,Appetizer,Food,17.07,16 and over
+f7177163c833dff4b38fc8d2872f1ec6,44,Item 44,Drink,Beverage,10.11,8 to 15.99
+6c8349cc7260ae62e3b1396831a8398f,45,Item 45,Appetizer,Food,10.10,8 to 15.99
+d9d4f495e875a2e075a1a4a6e1b9770f,46,Item 46,Drink,Beverage,18.78,16 and over
+67c6a1e7ce56d3d6fa748ab6d9af3fd7,47,Item 47,Drink,Beverage,16.29,16 and over
+642e92efb79421734881b53e1e1b18b6,48,Item 48,Side,Food,14.09,8 to 15.99
+f457c545a9ded88f18ecee47145a72c0,49,Item 49,Appetizer,Food,10.37,8 to 15.99
+c0c7c76d30bd3dcaefc96f40275bdc0a,50,Item 50,Drink,Beverage,6.70,Under 8
+2838023a778dfaecdc212708f721b788,51,Item 51,Entree,Food,6.08,Under 8
+9a1158154dfa42caddbd0694a4e9bdc8,52,Item 52,Entree,Food,18.19,16 and over
+d82c8d1619ad8176d665453cfb2e55f0,53,Item 53,Drink,Beverage,8.74,8 to 15.99
+a684eceee76fc522773286a895bc8436,54,Item 54,Entree,Food,10.77,8 to 15.99
+b53b3a3d6ab90ce0268229151c9bde11,55,Item 55,Dessert,Food,5.00,Under 8
+9f61408e3afb633e50cdf1b20de6f466,56,Item 56,Appetizer,Food,15.70,8 to 15.99
+72b32a1f754ba1c09b3695e0cb6cde7f,57,Item 57,Side,Food,4.05,Under 8
+66f041e16a60928b05a7e228a89c3799,58,Item 58,Entree,Food,15.39,8 to 15.99
+093f65e080a295f8076b1c5722a46aa2,59,Item 59,Side,Food,16.99,16 and over
+072b030ba126b2f4b2374f342be9ed44,60,Item 60,Appetizer,Food,15.93,8 to 15.99
+7f39f8317fbdb1988ef4c628eba02591,61,Item 61,Entree,Food,20.04,16 and over
+44f683a84163b3523afe57c2e008bc8c,62,Item 62,Side,Food,13.13,8 to 15.99
+03afdbd66e7929b125f8597834fa83a4,63,Item 63,Dessert,Food,13.57,8 to 15.99
+ea5d2f1c4608232e07d3aa3d998e5135,64,Item 64,Entree,Food,13.64,8 to 15.99
+fc490ca45c00b1249bbe3554a4fdf6fb,65,Item 65,Drink,Beverage,13.38,8 to 15.99
+3295c76acbf4caaed33c36b1b5fc2cb1,66,Item 66,Drink,Beverage,7.99,Under 8
+735b90b4568125ed6c3f678819b6e058,67,Item 67,Drink,Beverage,14.06,8 to 15.99
+a3f390d88e4c41f2747bfa2f1b5f87db,68,Item 68,Dessert,Food,3.70,Under 8
+14bfa6bb14875e45bba028a21ed38046,69,Item 69,Dessert,Food,23.54,16 and over
+7cbbc409ec990f19c78c75bd1e06f215,70,Item 70,Entree,Food,17.49,16 and over
+e2c420d928d4bf8ce0ff2ec19b371514,71,Item 71,Drink,Beverage,21.86,16 and over
+32bb90e8976aab5298d5da10fe66f21d,72,Item 72,Drink,Beverage,14.70,8 to 15.99
+d2ddea18f00665ce8623e36bd4e3c7c5,73,Item 73,Appetizer,Food,3.81,Under 8
+ad61ab143223efbc24c7d2583be69251,74,Item 74,Entree,Food,20.79,16 and over
+d09bf41544a3365a46c9077ebb5e35c3,75,Item 75,Dessert,Food,17.39,16 and over
+fbd7939d674997cdb4692d34de8633c4,76,Item 76,Dessert,Food,12.30,8 to 15.99
+28dd2c7955ce926456240b2ff0100bde,77,Item 77,Entree,Food,13.08,8 to 15.99
+35f4a8d465e6e1edc05f3d8ab658c551,78,Item 78,Drink,Beverage,10.03,8 to 15.99
+d1fe173d08e959397adf34b1d77e88d7,79,Item 79,Dessert,Food,22.68,16 and over
+f033ab37c30201f73f142449d037028d,80,Item 80,Appetizer,Food,18.02,16 and over
+43ec517d68b6edd3015b3edc9a11367b,81,Item 81,Drink,Beverage,10.73,8 to 15.99
+9778d5d219c5080b9a6a17bef029331c,82,Item 82,Side,Food,11.26,8 to 15.99
+fe9fc289c3ff0af142b6d3bead98a923,83,Item 83,Side,Food,5.42,Under 8
+68d30a9594728bc39aa24be94b319d21,84,Item 84,Side,Food,16.90,16 and over
+3ef815416f775098fe977004015c6193,85,Item 85,Side,Food,5.17,Under 8
+93db85ed909c13838ff95ccfa94cebd9,86,Item 86,Drink,Beverage,7.64,Under 8
+c7e1249ffc03eb9ded908c236bd1996d,87,Item 87,Entree,Food,22.39,16 and over
+2a38a4a9316c49e5a833517c45d31070,88,Item 88,Side,Food,11.50,8 to 15.99
+7647966b7343c29048673252e490f736,89,Item 89,Dessert,Food,21.82,16 and over
+8613985ec49eb8f757ae6439e879bb2a,90,Item 90,Side,Food,13.35,8 to 15.99
+54229abfcfa5649e7003b83dd4755294,91,Item 91,Side,Food,15.83,8 to 15.99
+92cc227532d17e56e07902b254dfad10,92,Item 92,Drink,Beverage,3.52,Under 8
+98dce83da57b0395e163467c9dae521b,93,Item 93,Dessert,Food,3.83,Under 8
+f4b9ec30ad9f68f89b29639786cb62ef,94,Item 94,Side,Food,14.67,8 to 15.99
+812b4ba287f5ee0bc9d43bbf5bbe87fb,95,Item 95,Drink,Beverage,16.45,16 and over
+26657d5ff9020d2abefe558796b99584,96,Item 96,Dessert,Food,22.55,16 and over
+e2ef524fbf3d9fe611d5a8e90fefdc9c,97,Item 97,Dessert,Food,6.21,Under 8
+ed3d2c21991e3bef5e069713af9fa6ca,98,Item 98,Appetizer,Food,12.38,8 to 15.99
+ac627ab1ccbdb62ec96e702f07f6425b,99,Item 99,Drink,Beverage,14.04,8 to 15.99
+f899139df5e1059396431415e770c6dd,100,Item 100,Side,Food,5.42,Under 8
+38b3eff8baf56627478ec76a704e9b52,101,Item 101,Dessert,Food,20.10,16 and over
+ec8956637a99787bd197eacd77acce5e,102,Item 102,Entree,Food,4.71,Under 8
+6974ce5ac660610b44d9b9fed0ff9548,103,Item 103,Side,Food,15.26,8 to 15.99
+c9e1074f5b3f9fc8ea15d152add07294,104,Item 104,Dessert,Food,11.18,8 to 15.99
+65b9eea6e1cc6bb9f0cd2a47751a186f,105,Item 105,Side,Food,18.54,16 and over
+f0935e4cd5920aa6c7c996a5ee53a70f,106,Item 106,Side,Food,16.92,16 and over
+a97da629b098b75c294dffdc3e463904,107,Item 107,Drink,Beverage,8.67,8 to 15.99
+a3c65c2974270fd093ee8a9bf8ae7d0b,108,Item 108,Side,Food,9.67,8 to 15.99
+2723d092b63885e0d7c260cc007e8b9d,109,Item 109,Drink,Beverage,14.01,8 to 15.99
+5f93f983524def3dca464469d2cf9f3e,110,Item 110,Drink,Beverage,18.96,16 and over
+698d51a19d8a121ce581499d7b701668,111,Item 111,Appetizer,Food,14.98,8 to 15.99
+7f6ffaa6bb0b408017b62254211691b5,112,Item 112,Dessert,Food,6.26,Under 8
+73278a4a86960eeb576a8fd4c9ec6997,113,Item 113,Dessert,Food,3.50,Under 8
+5fd0b37cd7dbbb00f97ba6ce92bf5add,114,Item 114,Dessert,Food,22.34,16 and over
+2b44928ae11fb9384c4cf38708677c48,115,Item 115,Appetizer,Food,6.11,Under 8
+c45147dee729311ef5b5c3003946c48f,116,Item 116,Drink,Beverage,3.66,Under 8
+eb160de1de89d9058fcb0b968dbbbd68,117,Item 117,Side,Food,20.11,16 and over
+5ef059938ba799aaa845e1c2e8a762bd,118,Item 118,Appetizer,Food,20.73,16 and over
+07e1cd7dca89a1678042477183b7ac3f,119,Item 119,Side,Food,13.92,8 to 15.99
+da4fb5c6e93e74d3df8527599fa62642,120,Item 120,Dessert,Food,14.86,8 to 15.99
+4c56ff4ce4aaf9573aa5dff913df997a,121,Item 121,Side,Food,6.74,Under 8
+a0a080f42e6f13b3a2df133f073095dd,122,Item 122,Side,Food,5.65,Under 8
+202cb962ac59075b964b07152d234b70,123,Item 123,Dessert,Food,14.92,8 to 15.99
+c8ffe9a587b126f152ed3d89a146b445,124,Item 124,Drink,Beverage,16.29,16 and over
+3def184ad8f4755ff269862ea77393dd,125,Item 125,Appetizer,Food,14.97,8 to 15.99
+069059b7ef840f0c74a814ec9237b6ec,126,Item 126,Dessert,Food,16.98,16 and over
+ec5decca5ed3d6b8079e2e7e7bacc9f2,127,Item 127,Side,Food,8.62,8 to 15.99
+76dc611d6ebaafc66cc0879c71b5db5c,128,Item 128,Side,Food,17.29,16 and over
+d1f491a404d6854880943e5c3cd9ca25,129,Item 129,Drink,Beverage,23.52,16 and over
+9b8619251a19057cff70779273e95aa6,130,Item 130,Dessert,Food,17.29,16 and over
+1afa34a7f984eeabdbb0a7d494132ee5,131,Item 131,Entree,Food,9.43,8 to 15.99
+65ded5353c5ee48d0b7d48c591b8f430,132,Item 132,Entree,Food,17.39,16 and over
+9fc3d7152ba9336a670e36d0ed79bc43,133,Item 133,Dessert,Food,16.28,16 and over
+02522a2b2726fb0a03bb19f2d8d9524d,134,Item 134,Drink,Beverage,10.81,8 to 15.99
+7f1de29e6da19d22b51c68001e7e0e54,135,Item 135,Drink,Beverage,6.31,Under 8
+42a0e188f5033bc65bf8d78622277c4e,136,Item 136,Drink,Beverage,18.65,16 and over
+3988c7f88ebcb58c6ce932b957b6f332,137,Item 137,Entree,Food,18.74,16 and over
+013d407166ec4fa56eb1e1f8cbe183b9,138,Item 138,Entree,Food,6.88,Under 8
+e00da03b685a0dd18fb6a08af0923de0,139,Item 139,Drink,Beverage,11.14,8 to 15.99
+1385974ed5904a438616ff7bdb3f7439,140,Item 140,Side,Food,22.31,16 and over
+0f28b5d49b3020afeecd95b4009adf4c,141,Item 141,Dessert,Food,6.98,Under 8
+a8baa56554f96369ab93e4f3bb068c22,142,Item 142,Dessert,Food,22.67,16 and over
+903ce9225fca3e988c2af215d4e544d3,143,Item 143,Dessert,Food,10.82,8 to 15.99
+0a09c8844ba8f0936c20bd791130d6b6,144,Item 144,Appetizer,Food,4.94,Under 8
+2b24d495052a8ce66358eb576b8912c8,145,Item 145,Appetizer,Food,15.36,8 to 15.99
+a5e00132373a7031000fd987a3c9f87b,146,Item 146,Entree,Food,5.71,Under 8
+8d5e957f297893487bd98fa830fa6413,147,Item 147,Appetizer,Food,4.04,Under 8
+47d1e990583c9c67424d369f3414728e,148,Item 148,Entree,Food,23.83,16 and over
+f2217062e9a397a1dca429e7d70bc6ca,149,Item 149,Appetizer,Food,5.68,Under 8
+7ef605fc8dba5425d6965fbd4c8fbe1f,150,Item 150,Dessert,Food,17.48,16 and over

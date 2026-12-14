@@ -1,0 +1,141 @@
+version: 2
+
+models:
+  - name: fct_order_line
+    description: Main fact table, one row per order line item.
+    columns:
+      - name: order_line_key
+        description: >
+          unique: this is the grain test. If a Type 2 join ever matched two
+          versions of the same customer, the order line would appear twice and
+          its revenue would be counted twice.
+          not_null: a line without a key could not be traced back to its order.
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_key
+        description: >
+          not_null: the customer join depends on date ranges. A gap between two
+          versions would leave this key empty, and the line would disappear
+          from every loyalty tier or city report.
+          relationships: every key must exist in dim_customer, otherwise an
+          inner join drops the sale and the tiers no longer add up to the total.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+      - name: restaurant_key
+        description: >
+          not_null: commission_amount is calculated from the restaurant row
+          found by this join. No match means NULL commission, and SUM skips
+          NULLs, so MetroEats income would be understated without any error.
+          relationships: protects the cuisine and brand reports the same way.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_restaurant')
+                field: restaurant_key
+      - name: item_key
+        description: >
+          relationships: item_category only exists in dim_item now. A line with
+          an unknown item would be missing from all category revenue.
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_item')
+                field: item_key
+      - name: date_key
+        description: >
+          not_null: dim_date is generated from the order dates. An order outside
+          that range would get no date and drop out of every monthly trend.
+        data_tests:
+          - not_null
+
+  - name: fct_order
+    description: Order-level fact table, one row per order. Holds tip.
+    columns:
+      - name: order_id
+        description: >
+          unique: this table exists so that tip is counted once per order. A
+          duplicate order_id would bring back the double count from Milestone 2
+          query C2, where tips went from 5,803.00 to 11,163.50.
+        data_tests:
+          - unique
+      - name: driver_key
+        description: >
+          relationships: tips are analyzed by driver and vehicle type, so an
+          order with an unknown driver would remove its tip from that report.
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_driver')
+                field: driver_key
+
+  - name: dim_customer
+    description: Customer dimension (SCD Type 2 on address and loyalty tier).
+    columns:
+      - name: customer_key
+        description: >
+          unique: customer_id repeats in this table because each version gets a
+          row, so the surrogate key is the only safe join key. A duplicate here
+          would fan out fct_order_line and inflate revenue.
+        data_tests:
+          - unique
+      - name: is_current
+        description: >
+          accepted_values: queries that want today's customers filter on
+          is_current = 'Y'. Any other value would hide customers from them.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Y', 'N']
+
+  - name: dim_restaurant
+    description: Restaurant dimension (SCD Type 2 on commission rate and active flag).
+    columns:
+      - name: restaurant_key
+        description: >
+          unique: a duplicate would double both the revenue and the commission
+          of that restaurant.
+        data_tests:
+          - unique
+      - name: restaurant_name
+        description: >
+          not_null: name comes from a LEFT JOIN to the current source. If a
+          restaurant were removed from the source but still had history, its
+          name would be NULL and it would show up as a blank row in rankings.
+        data_tests:
+          - not_null
+
+  - name: dim_item
+    description: Menu item dimension (Type 1).
+    columns:
+      - name: item_key
+        description: >
+          unique: one item has 33 order lines on average, so one duplicated item
+          row would double count all of its lines.
+        data_tests:
+          - unique
+
+  - name: dim_driver
+    description: Driver dimension (Type 1).
+    columns:
+      - name: driver_key
+        description: >
+          unique: a duplicated driver would double that driver's orders and tips
+          in fct_order.
+        data_tests:
+          - unique
+
+  - name: dim_date
+    description: Calendar dimension, one row per day.
+    columns:
+      - name: date_key
+        description: >
+          unique: a repeated day would double all revenue of that day and break
+          the running totals in the monthly queries.
+        data_tests:
+          - unique
