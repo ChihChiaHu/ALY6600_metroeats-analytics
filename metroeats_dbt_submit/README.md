@@ -67,6 +67,8 @@ erDiagram
     fct_order      }o--|| dim_date       : date_key
 ```
 
+![Star schema ERD](star_schema_erd.png)
+
 Full ERD: `star_schema_erd.png` (source: `star_schema_erd.dbml`). DDL: `01_star_schema_ddl.sql`.
 
 | Table | Grain | Rows | Key measures / attributes |
